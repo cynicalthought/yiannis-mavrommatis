@@ -131,8 +131,10 @@
             position: relative;
             overflow: hidden;
             aspect-ratio: 2073 / 2880;
-            height: min(90vh, calc(100vh - 100px));
-            max-width: 98%;
+            /* Size by width so the page keeps its proportions on narrow screens */
+            --page-h: min(90vh, calc(100vh - 100px));
+            width: min(98%, calc(var(--page-h) * 2073 / 2880));
+            height: auto;
             flex-shrink: 1;
             transition: transform 0.25s ease, opacity 0.2s ease;
             box-shadow:
@@ -143,13 +145,13 @@
 
         .viewer-container.dual #page1Frame {
             border-radius: 2px 0 0 2px;
-            max-width: 49%;
+            width: min(49%, calc(var(--page-h) * 2073 / 2880));
             box-shadow: 8px 0 20px -8px rgba(0,0,0,0.5), 0 4px 12px rgba(0,0,0,0.4), 0 20px 60px rgba(0,0,0,0.5);
         }
 
         .viewer-container.dual #page2Frame {
             border-radius: 0 2px 2px 0;
-            max-width: 49%;
+            width: min(49%, calc(var(--page-h) * 2073 / 2880));
             box-shadow: -8px 0 20px -8px rgba(0,0,0,0.5), 0 4px 12px rgba(0,0,0,0.4), 0 20px 60px rgba(0,0,0,0.5);
         }
 
@@ -187,6 +189,10 @@
             transition: opacity 0.2s ease;
         }
 
+        /* The cover and inside cover have no scan margins to trim */
+        .page-frame img[src$="cover.jpg"], .page-frame img[src^="data:"] {
+            width: 100%; height: 100%; left: 0; top: 0; object-fit: cover;
+        }
         .page-frame.fading img { opacity: 0; }
         .page-frame img:not([src]) { visibility: hidden; }
         .home-btn {
@@ -504,9 +510,9 @@
             .btn { padding: 4px 8px; min-width: 44px; font-size: 0.62rem; }
             .page-info { font-size: 0.85rem; min-width: 80px; }
             .viewer-container.dual #page1Frame,
-            .viewer-container.dual #page2Frame { max-width: 98%; }
+            .viewer-container.dual #page2Frame { width: min(98%, calc(var(--page-h) * 2073 / 2880)); }
             #page2Frame { display: none !important; }
-            .page-frame { height: min(88vh, calc(100vh - 110px)); }
+            .page-frame { --page-h: min(88vh, calc(100vh - 110px)); }
             .icon-btn { width: 30px; height: 30px; font-size: 0.85rem; }
         }
     </style>
@@ -625,7 +631,7 @@
     <div class="toast" id="toast"></div>
 
     <script>
-        const totalPages = 206;
+        const totalPages = 208;   // cover + inside cover + 206 scanned pages
         let currentPage = 1;
         let dual = true;
         let dualForced = null; // null = auto, true/false = forced
@@ -648,7 +654,7 @@
         const progressFill = document.getElementById('progressFill');
 
         const pages = [
-            '0', '00', '000', '0000', '01', '02', '03a', '03b', '04a', '04b',
+            'cover', 'inside', '0', '00', '000', '0000', '01', '02', '03a', '03b', '04a', '04b',
             '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', 
             '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', 
             '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', 
@@ -672,20 +678,21 @@
         ];
 
         const labels = {
-            1:'Εξώφυλλο', 2:'Εκδότες', 3:'Αφιέρωση', 4:'Περιεχόμενα',
-            5:'Πρόλογος Μητροπολίτη (α)', 6:'Πρόλογος Μητροπολίτη (β)',
-            7:'Πρόλογος Μητροπολίτη (γ)', 8:'Πρόλογος Προέδρου Συνδέσμου',
-            9:'Πρόλογος Ελένης Χάρου', 10:'Πρόλογος Συγγραφέα'
+            1:'Εξώφυλλο', 2:'Εσώφυλλο', 3:'Σελίδα τίτλου', 4:'Εκδότες', 5:'Αφιέρωση', 6:'Περιεχόμενα',
+            7:'Πρόλογος Μητροπολίτη (α)', 8:'Πρόλογος Μητροπολίτη (β)',
+            9:'Πρόλογος Μητροπολίτη (γ)', 10:'Πρόλογος Προέδρου Συνδέσμου',
+            11:'Πρόλογος Ελένης Χάρου', 12:'Πρόλογος Συγγραφέα'
         };
 
         /* Table of contents: front matter by position, chapters by printed page number */
         const toc = [
             { page: 1,  title: 'Εξώφυλλο' },
-            { page: 2,  title: 'Στοιχεία έκδοσης' },
-            { page: 3,  title: 'Αφιέρωση' },
-            { page: 4,  title: 'Περιεχόμενα' },
-            { page: 5,  title: 'Πρόλογοι επιτίμων' },
-            { page: 10, title: 'Πρόλογος συγγραφέα' },
+            { page: 3,  title: 'Σελίδα τίτλου' },
+            { page: 4,  title: 'Στοιχεία έκδοσης' },
+            { page: 5,  title: 'Αφιέρωση' },
+            { page: 6,  title: 'Περιεχόμενα' },
+            { page: 7,  title: 'Πρόλογοι επιτίμων' },
+            { page: 12, title: 'Πρόλογος συγγραφέα' },
             { book: 7,   title: 'Εισαγωγή' },
             { book: 11,  title: 'Βίος του Οσίου Θεοδώρου' },
             { book: 24,  title: 'Το Χρονικό του Χειλά' },
@@ -719,8 +726,12 @@
             setTimeout(res, 1500);
         });
         const HIRES_ZOOM = 1.2;
+        /* Plain inside cover, so the title page stays on the right as in the printed book */
+        const BLANK_PAGE = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1386" height="1900"><rect width="100%" height="100%" fill="#6B1F27"/></svg>');
         function fname(n, full) {
             const name = pages[n - 1];
+            if (name === 'cover') return '../img/cover.jpg';
+            if (name === 'inside') return BLANK_PAGE;
             return full ? `Pages/${name}.jpg` : `Pages/web/${name}.${imgExt}`;
         }
 
@@ -1063,7 +1074,20 @@
             }));
         }
 
+        /* Saved positions predate the cover and inside cover (2 pages added): shift them once */
+        function migrateState() {
+            try {
+                if (localStorage.getItem(STORAGE_KEY + '-v') === '2') return;
+                const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+                if (s && s.page) { s.page += 2; localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); }
+                const bm = JSON.parse(localStorage.getItem(STORAGE_KEY + '-bm') || 'null');
+                if (Array.isArray(bm)) localStorage.setItem(STORAGE_KEY + '-bm', JSON.stringify(bm.map(n => n + 2)));
+                localStorage.setItem(STORAGE_KEY + '-v', '2');
+            } catch {}
+        }
+
         function loadState() {
+            migrateState();
             try {
                 const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
                 if (s.page) currentPage = s.page;

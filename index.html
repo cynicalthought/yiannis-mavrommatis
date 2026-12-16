@@ -53,7 +53,8 @@
   .lang button{background:none;border:0;color:var(--muted);font:500 .72rem var(--sans);letter-spacing:.1em;padding:6px 10px;cursor:pointer}
   .lang button[aria-pressed="true"]{background:var(--burgundy);color:#fff}
   .menu-btn{display:none;background:none;border:1px solid var(--line2);color:var(--text);width:40px;height:36px;border-radius:2px;cursor:pointer;font-size:1.1rem}
-  @media(max-width:900px){
+  .brand,.links a{white-space:nowrap}
+  @media(max-width:1180px){
     .menu-btn{display:block}
     .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px var(--pad) 20px;display:none}
     .links.open{display:flex}
@@ -80,7 +81,8 @@
   .btn.solid{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
   .btn:hover{background:var(--gold2);border-color:var(--gold2);color:#fff}
   .portrait{position:relative;justify-self:end;width:100%;max-width:400px}
-  .portrait::before{content:'';position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--brass);opacity:.6}
+  .portrait .frame{position:relative;display:block}
+  .portrait .frame::before{content:'';position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--brass);opacity:.6}
   .portrait img{position:relative;box-shadow:0 24px 50px rgba(40,25,10,.22);width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
   .portrait figcaption{position:relative;font-size:.72rem;color:var(--faint);margin-top:10px;letter-spacing:.03em}
   @media(max-width:860px){
@@ -88,7 +90,7 @@
     .hero-in{grid-template-columns:1fr}
     .portrait{justify-self:start;max-width:210px;order:-1;margin-left:14px}
     .portrait img{aspect-ratio:1/1}
-    .portrait::before{display:none}
+    .portrait .frame::before{display:none}
     .creds{grid-template-columns:1fr}
   }
 
@@ -112,7 +114,7 @@
   figure img{border:1px solid var(--line)}
   figcaption{font-size:.78rem;color:var(--faint);margin-top:.7em;line-height:1.5}
   .facts{list-style:none;border-top:1px solid var(--line)}
-  .facts li{display:grid;grid-template-columns:9em 1fr;gap:1em;padding:.75em 0;border-bottom:1px solid var(--line);font-size:.94rem}
+  .facts li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:1em;padding:.75em 0;border-bottom:1px solid var(--line);font-size:.94rem}
   .facts li>span:first-child{color:var(--gold);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;padding-top:.3em}
 
   /* career */
@@ -125,6 +127,9 @@
   /* book */
   .book-grid{display:grid;grid-template-columns:.62fr 1.38fr;gap:clamp(32px,6vw,88px);align-items:start}
   @media(max-width:860px){.book-grid{grid-template-columns:1fr}}
+  .book-grid>*,.two>*,.hero-in>*{min-width:0}
+  .two.book-meta{grid-template-columns:1fr 1fr;gap:40px}
+  @media(max-width:1040px){.two.book-meta{grid-template-columns:1fr}}
   .subtitle{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.45;color:var(--muted);margin:-.2em 0 1.2em}
   .toc{columns:2;column-gap:2.4em;list-style:none;margin-top:1em}
   .toc li{break-inside:avoid}
@@ -261,7 +266,7 @@
       </div>
     </div>
     <figure class="portrait">
-      <img src="img/portrait.jpg?v=4" width="1080" height="1350" alt="Πορτρέτο του Γιάννη Μαυρομμάτη">
+      <span class="frame"><img src="img/portrait.jpg?v=5" width="1080" height="1350" alt="Πορτρέτο του Γιάννη Μαυρομμάτη"></span>
       <figcaption><span lang="el">Στη Μονή Οσίου Θεοδώρου, 2017 · Λήψη: Βαλέριος Καλοκαιρινός / Photo-Cerigo</span><span lang="en">At the Monastery of Saint Theodore, 2017 · Filmed by Valerio Kalokairinos / Photo-Cerigo</span></figcaption>
     </figure>
   </div>
@@ -344,7 +349,7 @@
           <a class="btn" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Αγορά · Εξάντας</span><span lang="en">Buy · Exandas</span></a>
         </div>
         <div class="rule"></div>
-        <div class="two" style="grid-template-columns:1fr 1fr;gap:40px">
+        <div class="two book-meta">
           <ul class="facts">
             <li><span lang="el">Έκδοση</span><span lang="en">Published</span><span><span lang="el">Αθήνα, 2025 · 200 σελ.</span><span lang="en">Athens, 2025 · 200 pp.</span></span></li>
             <li><span lang="el">Επιμέλεια</span><span lang="en">Editor</span><span><span lang="el">Ρόζα Φατσέα</span><span lang="en">Roza Fatsea</span></span></li>
