@@ -117,6 +117,20 @@
   .facts li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:1em;padding:.75em 0;border-bottom:1px solid var(--line);font-size:.94rem}
   .facts li>span:first-child{color:var(--gold);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;padding-top:.3em}
 
+
+  /* affiliations: institutions named in text (no institutional logos), with links to public records where they exist */
+  .affil{margin-top:clamp(40px,6vw,64px);padding-top:26px;border-top:1px solid var(--line)}
+  .affil .eyebrow{margin-bottom:18px}
+  .affil ul{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+  .affil li{border-top:2px solid var(--brass);padding-top:12px;display:flex;flex-direction:column;gap:4px}
+  .affil .in{font-family:var(--serif);font-size:1.12rem;line-height:1.25;color:var(--text)}
+  .affil .ro{font-size:.82rem;line-height:1.45;color:var(--muted)}
+  .affil a{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;margin-top:4px}
+  .affil a:hover{text-decoration:underline}
+  @media(max-width:1060px){.affil ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:640px){.affil ul{grid-template-columns:1fr 1fr}}
+  @media(max-width:400px){.affil ul{grid-template-columns:1fr}}
+
   /* career */
   .career{list-style:none;margin-top:2.4em}
   .career li{display:grid;grid-template-columns:7.5em 1fr;gap:1.4em;padding:1em 0;border-top:1px solid var(--line)}
@@ -313,6 +327,16 @@
         </ol>
       </div>
     </div>
+    <div class="affil reveal">
+      <div class="eyebrow"><span lang="el">Θεσμικές συνεργασίες</span><span lang="en">Affiliations</span></div>
+      <ul>
+        <li><span class="in"><span lang="el">Πανεπιστήμιο του Bristol</span><span lang="en">University of Bristol</span></span><span class="ro"><span lang="el">Διδάκτωρ Εκπαίδευσης, 1995</span><span lang="en">PhD in Education, 1995</span></span><a href="https://research-information.bris.ac.uk/en/studentTheses/classroom-assessment-in-greek-primary-schools/" target="_blank" rel="noopener"><span lang="el">Η διατριβή ↗</span><span lang="en">Thesis record ↗</span></a></li>
+        <li><span class="in"><span lang="el">Ίδρυμα Κρατικών Υποτροφιών (ΙΚΥ)</span><span lang="en">State Scholarships Foundation (IKY)</span></span><span class="ro"><span lang="el">Υπότροφος για τις διδακτορικές σπουδές</span><span lang="en">Doctoral scholar</span></span></li>
+        <li><span class="in"><span lang="el">Παιδαγωγικό Ινστιτούτο</span><span lang="en">Pedagogical Institute</span></span><span class="ro"><span lang="el">Πάρεδρος, Τμήμα Επιμόρφωσης &amp; Αξιολόγησης</span><span lang="en">Advisor, Training &amp; Evaluation</span></span></li>
+        <li><span class="in"><span lang="el">Υπουργείο Παιδείας · Γενικό Προξενείο Σαν Φρανσίσκο</span><span lang="en">Ministry of Education · Consulate General, San Francisco</span></span><span class="ro"><span lang="el">Συντονιστής Εκπαίδευσης, 1998–2002</span><span lang="en">Education Coordinator, 1998–2002</span></span></li>
+        <li><span class="in"><span lang="el">Κυθηραϊκός Σύνδεσμος Αθηνών</span><span lang="en">Kytherian Association of Athens</span></span><span class="ro"><span lang="el">Μέλος ΔΣ από το 2021</span><span lang="en">Board member since 2021</span></span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -436,21 +460,21 @@
     </div>
     <div class="videos reveal">
       <article class="video">
-        <button class="player" data-yt="zzILSuG5Nl8" style="background-image:url('img/yt-zzILSuG5Nl8.jpg')" aria-label="Αναπαραγωγή: Σύντομη ιστορία Οσίου Θεοδώρου Κυθήρων">
+        <button class="player" data-yt="zzILSuG5Nl8" style="background-image:url('img/yt-zzILSuG5Nl8.jpg?v=2')" aria-label="Αναπαραγωγή: Σύντομη ιστορία Οσίου Θεοδώρου Κυθήρων">
           <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
         </button>
         <div class="meta">
           <h3>Σύντομη ιστορία Οσίου Θεοδώρου Κυθήρων</h3>
-          <p><span lang="el">Ο συγγραφέας μιλά για τον Όσιο Θεόδωρο δίπλα στην Τιμία Κάρα του Αγίου · Οκτώβριος 2017 · 5 λεπτά</span><span lang="en">The author on Saint Theodore, beside the Saint's holy relic · October 2017 · 5 min (in Greek)</span></p>
+          <p><span lang="el">Ο συγγραφέας μιλά για τον Όσιο Θεόδωρο δίπλα στην Τιμία Κάρα του Αγίου · 11 Μαΐου 2017 · TsirigoTV · 5 λεπτά</span><span lang="en">The author on Saint Theodore, beside the Saint's holy relic · 11 May 2017 · TsirigoTV · 5 min (in Greek)</span></p>
         </div>
       </article>
         <article class="video">
-          <button class="player" data-yt="Mn7jsQQXkRg" style="background-image:url('img/yt-Mn7jsQQXkRg.jpg')" aria-label="Αναπαραγωγή: Ιστορία Οσίου Θεοδώρου Κυθήρων">
+          <button class="player" data-yt="Mn7jsQQXkRg" style="background-image:url('img/yt-Mn7jsQQXkRg.jpg?v=2')" aria-label="Αναπαραγωγή: Ιστορία Οσίου Θεοδώρου Κυθήρων">
             <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
           </button>
           <div class="meta">
             <h3><span lang="el">Η ιστορία του Οσίου Θεοδώρου: η ομιλία του 2017</span><span lang="en">The history of Saint Theodore: the 2017 talk</span></h3>
-            <p><span lang="el">Πλήρης ομιλία στο προαύλιο της Μονής, 30 Ιουλίου 2017 · 2 ώρες 34 λεπτά</span><span lang="en">Full talk in the monastery courtyard, 30 July 2017 · 2 h 34 min (in Greek)</span></p>
+            <p><span lang="el">Πλήρης ομιλία στο προαύλιο της Μονής, 30 Ιουλίου 2017 · Photo-Cerigo · 2 ώρες 34 λεπτά</span><span lang="en">Full talk in the monastery courtyard, 30 July 2017 · Photo-Cerigo · 2 h 34 min (in Greek)</span></p>
           </div>
         </article>
         <article class="video">
