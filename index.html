@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Γιάννης Μαυρομμάτης — Ιστορικός ερευνητής · Yiannis Mavrommatis</title>
+<title>Γιάννης Μαυρομμάτης — Εκπαιδευτικός, ερευνητής, συγγραφέας</title>
 <meta name="description" content="Γιάννης Μαυρομμάτης, εκπαιδευτικός και ερευνητής από τις Πιτσινάδες Κυθήρων, συγγραφέας του βιβλίου «Άγιος Θεόδωρος Προστάτης των Κυθήρων» (2025).">
 <link rel="canonical" href="https://cynicalthought.github.io/yiannis-mavrommatis/">
 <meta property="og:type" content="profile">
@@ -12,294 +12,408 @@
 <meta property="og:image" content="https://cynicalthought.github.io/yiannis-mavrommatis/img/og.jpg">
 <meta property="og:url" content="https://cynicalthought.github.io/yiannis-mavrommatis/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14100B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2314100B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23D4A84B'%3EΓΜ%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Γιάννης Μαυρομμάτης","alternateName":"Yiannis Mavrommatis","jobTitle":"Educator and historical researcher","alumniOf":"University of Bristol","homeLocation":"Kythera, Greece","workExample":{"@type":"Book","name":"Άγιος Θεόδωρος Προστάτης των Κυθήρων","isbn":"9796180059489","datePublished":"2025","inLanguage":"el","url":"https://cynicalthought.github.io/yiannis-mavrommatis/book/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Γιάννης Μαυρομμάτης","alternateName":["Yiannis Mavrommatis","Ioannis Mavrommatis"],"jobTitle":"Educator and historical researcher","alumniOf":"University of Bristol","homeLocation":"Kythera, Greece","image":"https://cynicalthought.github.io/yiannis-mavrommatis/img/portrait.jpg","sameAs":["https://www.youtube.com/@ioannismavrommatis5253"],"workExample":{"@type":"Book","name":"Άγιος Θεόδωρος Προστάτης των Κυθήρων","isbn":"9796180059489","datePublished":"2025","inLanguage":"el","url":"https://cynicalthought.github.io/yiannis-mavrommatis/book/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Commissioner:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#14100B; --bg2:#1C160F; --burgundy:#5A1A1F; --text:#F0E6D0; --muted:#BFB29A;
-    --gold:#D4A84B; --line:rgba(212,168,75,.22);
+    --bg:#14100B; --bg2:#1A140E; --panel:#201911; --burgundy:#5A1A1F; --text:#F0E6D0; --muted:#B9AC93; --faint:#8C806B;
+    --gold:#D4A84B; --gold2:#E6C27A; --line:rgba(212,168,75,.18); --line2:rgba(212,168,75,.32);
     --serif:'EB Garamond',Georgia,serif; --sans:'Commissioner',system-ui,sans-serif;
+    --pad:clamp(20px,6vw,96px); --max:1160px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth;scroll-padding-top:72px}
-  body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.7;font-size:17px}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.75;font-size:17px;-webkit-font-smoothing:antialiased}
   img{max-width:100%;display:block}
-  a{color:var(--gold)}
-  /* language switching */
+  a{color:var(--gold);text-underline-offset:3px}
+  ::selection{background:var(--gold);color:var(--bg)}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--bg);padding:8px 14px;z-index:100}
+  .skip:focus{left:8px}
   html[data-lang="el"] [lang="en"]:not(html){display:none!important}
   html[data-lang="en"] [lang="el"]:not(html){display:none!important}
 
-  /* nav */
-  nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;
-      padding:14px clamp(18px,4vw,48px);background:rgba(20,16,11,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .brand{font-family:var(--serif);font-size:1.2rem;letter-spacing:.04em;color:var(--text);text-decoration:none}
-  .links{display:flex;gap:clamp(12px,2vw,28px);align-items:center}
-  .links a{color:var(--muted);text-decoration:none;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
-  .links a:hover{color:var(--gold)}
-  .lang{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}
-  .lang button{background:none;border:0;color:var(--muted);font:500 .75rem var(--sans);letter-spacing:.08em;padding:6px 10px;cursor:pointer}
-  .lang button.on{background:var(--gold);color:var(--bg)}
-  .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);font-size:1.1rem;padding:4px 10px;border-radius:3px;cursor:pointer}
-  @media(max-width:860px){
+  /* ── Nav ── */
+  nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+  nav.scrolled{background:rgba(20,16,11,.92);backdrop-filter:blur(10px);border-bottom-color:var(--line)}
+  .nav-in{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px var(--pad)}
+  .brand{font-family:var(--serif);font-size:1.25rem;color:var(--text);text-decoration:none;letter-spacing:.02em;display:flex;align-items:center;gap:12px}
+  .mono{width:34px;height:34px;border:1px solid var(--line2);display:grid;place-items:center;font-size:.95rem;color:var(--gold);letter-spacing:0}
+  .links{display:flex;gap:clamp(14px,2vw,30px);align-items:center}
+  .links a{color:var(--muted);text-decoration:none;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;position:relative;padding:4px 0}
+  .links a::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .25s}
+  .links a:hover,.links a.active{color:var(--text)}
+  .links a.active::after,.links a:hover::after{transform:scaleX(1)}
+  .lang{display:flex;border:1px solid var(--line2);border-radius:2px;overflow:hidden;margin-left:6px}
+  .lang button{background:none;border:0;color:var(--muted);font:500 .72rem var(--sans);letter-spacing:.1em;padding:6px 10px;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--gold);color:var(--bg)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line2);color:var(--text);width:40px;height:36px;border-radius:2px;cursor:pointer;font-size:1.1rem}
+  @media(max-width:900px){
     .menu-btn{display:block}
-    .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--bg);border-bottom:1px solid var(--line);display:none;padding:8px 24px 18px}
+    .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px var(--pad) 20px;display:none}
     .links.open{display:flex}
-    .links a{padding:10px 0;width:100%}
+    .links a{padding:12px 0;width:100%;border-bottom:1px solid var(--line)}
+    .links a::after{display:none}
+    .lang{margin:16px 0 0}
+    nav{background:rgba(20,16,11,.92);backdrop-filter:blur(10px);border-bottom-color:var(--line)}
   }
 
-  /* hero */
-  header.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(24px,5vw,72px);
-      padding:110px clamp(18px,6vw,96px) 60px;position:relative;overflow:hidden}
-  header.hero::before{content:'';position:absolute;inset:0;background:
-      linear-gradient(90deg,var(--bg) 35%,rgba(20,16,11,.55) 70%,rgba(20,16,11,.25)),
-      url('img/festival-2024.jpg') right center/cover no-repeat;opacity:.9;z-index:0}
-  header.hero::after{content:'';position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--bg));z-index:0}
-  .hero>*{position:relative;z-index:1}
-  .eyebrow{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-  h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;margin:.35em 0 .3em}
-  .lede{font-size:1.1rem;color:var(--muted);max-width:34em}
-  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
-  .btn{display:inline-block;padding:12px 22px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;border-radius:2px;transition:.2s}
-  .btn.solid,.btn:hover{background:var(--gold);color:var(--bg)}
-  .btn.solid:hover{background:#e6bf66}
-  .cover{justify-self:center;width:min(340px,80%);aspect-ratio:2/2.9;background:linear-gradient(160deg,#6b2128,var(--burgundy) 55%,#3d1014);
-      border:1px solid rgba(212,168,75,.5);box-shadow:0 30px 70px rgba(0,0,0,.6),inset 0 0 0 10px rgba(0,0,0,.12),inset 0 0 0 11px rgba(212,168,75,.45);
-      padding:12% 10%;display:flex;flex-direction:column;justify-content:space-between;text-align:center;text-decoration:none;color:var(--text);transform:rotate(1.5deg);transition:transform .3s}
-  .cover:hover{transform:rotate(0) translateY(-4px)}
-  .cover .a{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-  .cover .t{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.15}
-  .cover .cross{color:var(--gold);font-size:1.6rem;line-height:1}
-  .cover .s{font-family:var(--serif);font-style:italic;font-size:.95rem;color:var(--muted)}
-  .cover .y{font-size:.7rem;letter-spacing:.2em;color:var(--gold)}
-  @media(max-width:860px){header.hero{grid-template-columns:1fr;text-align:left}header.hero::before{background:linear-gradient(var(--bg) 10%,rgba(20,16,11,.75)),url('img/festival-2024.jpg') center/cover}.cover{width:min(260px,70%)}}
+  /* ── Hero ── */
+  .hero{position:relative;min-height:min(100vh,940px);display:flex;align-items:center;padding:120px var(--pad) 80px;overflow:hidden;
+        background:radial-gradient(ellipse at 78% 40%,rgba(90,26,31,.35),transparent 60%),var(--bg)}
+  .hero::before{content:'';position:absolute;inset:0;background:url('img/festival-2024.jpg') center/cover;opacity:.07;filter:grayscale(1)}
+  .hero-in{position:relative;max-width:var(--max);margin:0 auto;width:100%;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,6vw,96px);align-items:center}
+  .kicker{display:flex;align-items:center;gap:14px;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+  .kicker::before{content:'';width:36px;height:1px;background:var(--gold)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,7.2vw,5.6rem);line-height:1;letter-spacing:-.01em;margin:.32em 0 .38em}
+  .lede{font-family:var(--serif);font-size:clamp(1.2rem,1.9vw,1.45rem);line-height:1.5;color:var(--muted);max-width:30em}
+  .creds{list-style:none;margin-top:2.2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;max-width:640px}
+  .creds li{border-top:1px solid var(--line2);padding-top:10px;font-size:.86rem;line-height:1.5;color:var(--muted)}
+  .creds b{display:block;font-weight:500;color:var(--text);font-size:.92rem}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2.4rem}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-radius:1px;transition:background .2s,color .2s}
+  .btn.solid{background:var(--gold);color:var(--bg)}
+  .btn:hover{background:var(--gold2);border-color:var(--gold2);color:var(--bg)}
+  .portrait{position:relative;justify-self:end;width:100%;max-width:400px}
+  .portrait::before{content:'';position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--line2)}
+  .portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:62% 0;filter:saturate(.85) contrast(1.02)}
+  .portrait figcaption{position:relative;font-size:.72rem;color:var(--faint);margin-top:10px;letter-spacing:.03em}
+  @media(max-width:860px){
+    .hero{padding-top:104px}
+    .hero-in{grid-template-columns:1fr}
+    .portrait{justify-self:start;max-width:210px;order:-1;margin-left:14px}
+    .portrait img{aspect-ratio:1/1}
+    .creds{grid-template-columns:1fr}
+  }
 
-  /* sections */
-  section{padding:clamp(64px,10vw,120px) clamp(18px,6vw,96px);border-top:1px solid var(--line)}
+  /* ── Sections ── */
+  section{padding:clamp(72px,11vw,136px) var(--pad);border-top:1px solid var(--line)}
   section.alt{background:var(--bg2)}
-  .wrap{max-width:1120px;margin:0 auto}
-  h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:.3em 0 .8em}
-  h3{font-family:var(--serif);font-weight:500;font-size:1.45rem;line-height:1.25;margin-bottom:.4em}
-  p+p{margin-top:1em}
-  .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+  .wrap{max-width:var(--max);margin:0 auto}
+  .sec-head{display:grid;grid-template-columns:auto 1fr;gap:0 22px;align-items:baseline;margin-bottom:clamp(36px,5vw,60px)}
+  .num{font-family:var(--serif);font-size:1.05rem;color:var(--gold);letter-spacing:.08em;grid-row:span 2;padding-top:.2em}
+  .eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.4vw,3.3rem);line-height:1.08;margin-top:.25em}
+  h3{font-family:var(--serif);font-weight:500;font-size:1.4rem;line-height:1.3}
+  p+p{margin-top:1.05em}
+  .two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,88px);align-items:start}
   @media(max-width:860px){.two{grid-template-columns:1fr}}
+  .prose{max-width:38em}
   .muted{color:var(--muted)}
-  blockquote{font-family:var(--serif);font-style:italic;font-size:1.35rem;line-height:1.5;border-left:2px solid var(--gold);padding:.2em 0 .2em 1.2em;margin:1.6em 0;color:var(--text)}
+  .rule{height:1px;background:var(--line);margin:2.4em 0}
+  blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2vw,1.55rem);line-height:1.45;position:relative;padding-left:1.2em;border-left:1px solid var(--gold)}
+  blockquote cite{display:block;font-style:normal;font-family:var(--sans);font-size:.78rem;letter-spacing:.08em;color:var(--faint);margin-top:1em}
   figure img{border:1px solid var(--line)}
-  figcaption{font-size:.8rem;color:var(--muted);margin-top:.6em;letter-spacing:.02em}
+  figcaption{font-size:.78rem;color:var(--faint);margin-top:.7em;line-height:1.5}
+  .facts{list-style:none;border-top:1px solid var(--line)}
+  .facts li{display:grid;grid-template-columns:9em 1fr;gap:1em;padding:.75em 0;border-bottom:1px solid var(--line);font-size:.94rem}
+  .facts li>span:first-child{color:var(--gold);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;padding-top:.3em}
 
-  .facts{list-style:none;margin-top:1.4em;border-top:1px solid var(--line)}
-  .facts li{display:grid;grid-template-columns:9.5em 1fr;gap:1em;padding:.7em 0;border-bottom:1px solid var(--line);font-size:.95rem}
-  .facts li span:first-child{color:var(--gold);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;padding-top:.25em}
+  /* career */
+  .career{list-style:none;margin-top:2.4em}
+  .career li{display:grid;grid-template-columns:7.5em 1fr;gap:1.4em;padding:1em 0;border-top:1px solid var(--line)}
+  .career .yr{font-family:var(--serif);color:var(--gold);font-size:1.1rem}
+  .career b{font-weight:500;display:block}
+  .career span.d{color:var(--muted);font-size:.93rem}
 
-  /* contents */
-  .toc{columns:2;column-gap:2.5em;list-style:none;margin-top:1.2em}
-  .toc li{break-inside:avoid;display:flex;justify-content:space-between;gap:1em;padding:.35em 0;border-bottom:1px dotted var(--line);font-size:.93rem}
-  .toc li a{color:var(--text);text-decoration:none}
-  .toc li a:hover{color:var(--gold)}
-  .toc li span{color:var(--gold);font-variant-numeric:tabular-nums}
+  /* book */
+  .book-grid{display:grid;grid-template-columns:.62fr 1.38fr;gap:clamp(32px,6vw,88px);align-items:start}
+  @media(max-width:860px){.book-grid{grid-template-columns:1fr}}
+  .cover{position:sticky;top:110px;width:100%;max-width:330px;aspect-ratio:2/2.9;text-decoration:none;color:var(--text);
+     background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,0) 7%,rgba(255,255,255,.04) 8%,rgba(0,0,0,0) 11%),linear-gradient(160deg,#6b2128,var(--burgundy) 55%,#3d1014);
+     box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(212,168,75,.35);display:flex;flex-direction:column;justify-content:space-between;text-align:center;padding:13% 12% 11% 15%;transition:transform .3s}
+  .cover::after{content:'';position:absolute;inset:12px 12px 12px 18px;border:1px solid rgba(212,168,75,.45);pointer-events:none}
+  .cover:hover{transform:translateY(-4px)}
+  .cover .a{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+  .cover .t{font-family:var(--serif);font-size:clamp(1.35rem,2.3vw,1.8rem);line-height:1.15}
+  .cover svg{width:26px;height:26px;margin:0 auto 14px;display:block}
+  .cover .s{font-family:var(--serif);font-style:italic;font-size:.9rem;line-height:1.35;color:var(--muted)}
+  .cover .y{font-size:.66rem;letter-spacing:.24em;color:var(--gold)}
+  @media(max-width:860px){.cover{position:relative;top:0;max-width:240px}}
+  .subtitle{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.45;color:var(--muted);margin:-.2em 0 1.2em}
+  .toc{columns:2;column-gap:2.4em;list-style:none;margin-top:1em}
+  .toc li{break-inside:avoid}
+  .toc a{display:flex;justify-content:space-between;gap:1em;padding:.42em 0;border-bottom:1px dotted var(--line2);font-size:.92rem;color:var(--text);text-decoration:none;transition:color .2s,padding .2s}
+  .toc a:hover{color:var(--gold);padding-left:.3em}
+  .toc a span{color:var(--gold);font-variant-numeric:tabular-nums}
   @media(max-width:640px){.toc{columns:1}}
 
   /* timeline */
-  .timeline{list-style:none;position:relative;margin-top:2em}
-  .timeline::before{content:'';position:absolute;left:6.2em;top:.4em;bottom:.4em;width:1px;background:var(--line)}
-  .timeline li{display:grid;grid-template-columns:5.4em 1fr;gap:1.8em;padding:.9em 0;position:relative}
-  .timeline li::before{content:'';position:absolute;left:calc(6.2em - 4px);top:1.45em;width:9px;height:9px;border-radius:50%;background:var(--gold)}
-  .timeline .yr{font-family:var(--serif);font-size:1.3rem;color:var(--gold);text-align:right}
+  .timeline{list-style:none;position:relative}
+  .timeline::before{content:'';position:absolute;left:5.6em;top:.6em;bottom:.6em;width:1px;background:var(--line2)}
+  .timeline li{display:grid;grid-template-columns:4.8em 1fr;gap:1.7em;padding:.85em 0;position:relative}
+  .timeline li::before{content:'';position:absolute;left:calc(5.6em - 4px);top:1.4em;width:9px;height:9px;transform:rotate(45deg);background:var(--bg);border:1px solid var(--gold)}
+  .timeline .yr{font-family:var(--serif);font-size:1.25rem;color:var(--gold);text-align:right}
 
-  /* works */
-  .works{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:2em}
-  .work{border:1px solid var(--line);padding:26px;background:rgba(0,0,0,.18);display:flex;flex-direction:column;gap:.5em}
-  .work .k{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-  .work p{font-size:.93rem;color:var(--muted)}
-  .work a{font-size:.85rem;margin-top:auto;padding-top:.6em}
-  .work.feature{grid-column:1/-1;display:grid;grid-template-columns:1fr 2fr;gap:28px;background:linear-gradient(120deg,rgba(90,26,31,.45),rgba(0,0,0,.2))}
-  @media(max-width:700px){.work.feature{grid-template-columns:1fr}}
+  /* videos */
+  .videos{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+  .videos .side{display:grid;gap:24px}
+  @media(max-width:860px){.videos{grid-template-columns:1fr}}
+  .video{background:var(--panel);border:1px solid var(--line)}
+  .player{position:relative;aspect-ratio:16/9;background:#000 center/cover no-repeat;cursor:pointer;border:0;width:100%;display:block}
+  .player::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.55))}
+  .player .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;background:rgba(20,16,11,.75);border:1px solid var(--gold);display:grid;place-items:center;z-index:1;transition:transform .2s,background .2s}
+  .player:hover .play{transform:translate(-50%,-50%) scale(1.07);background:var(--gold)}
+  .player .play svg{width:22px;height:22px;margin-left:4px;fill:var(--gold)}
+  .player:hover .play svg{fill:var(--bg)}
+  .player.playing::after{display:none}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video .meta{padding:16px 20px 20px}
+  .video .meta h3{font-size:1.2rem}
+  .video .meta p{font-size:.86rem;color:var(--muted);margin-top:.3em}
 
-  .event{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;border:1px solid var(--line);padding:28px;margin-top:2em;background:rgba(90,26,31,.22)}
+  /* publications */
+  .pubs{display:grid;grid-template-columns:12em 1fr;gap:0 40px}
+  .pubs h3{font-family:var(--sans);font-size:.72rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);padding-top:1.35em;border-top:1px solid var(--line2)}
+  .pubs ol{list-style:none;border-top:1px solid var(--line2)}
+  .pubs li{display:grid;grid-template-columns:4.2em 1fr auto;gap:1.2em;padding:1.1em 0;border-bottom:1px solid var(--line)}
+  .pubs .yr{font-family:var(--serif);color:var(--gold);font-size:1.1rem}
+  .pubs .ti{font-family:var(--serif);font-size:1.2rem;line-height:1.35}
+  .pubs .ve{display:block;font-size:.86rem;color:var(--muted);margin-top:.25em;font-family:var(--sans)}
+  .pubs .ln{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap;padding-top:.3em}
+  .pubs .ln:hover{text-decoration:underline}
+  @media(max-width:760px){.pubs{grid-template-columns:1fr}.pubs h3{border-top:0;padding-top:2em}.pubs li{grid-template-columns:3.6em 1fr}.pubs .ln{grid-column:2}}
+
+  .event{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;border:1px solid var(--line2);padding:30px;margin-top:56px;background:linear-gradient(120deg,rgba(90,26,31,.28),transparent)}
   .date{text-align:center;border:1px solid var(--gold);padding:12px 18px;min-width:96px}
-  .date b{display:block;font-family:var(--serif);font-size:2.4rem;font-weight:500;line-height:1;color:var(--gold)}
-  .date small{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+  .date b{display:block;font-family:var(--serif);font-size:2.5rem;font-weight:400;line-height:1;color:var(--gold)}
+  .date small{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase}
   @media(max-width:560px){.event{grid-template-columns:1fr}}
 
   /* contact */
-  .contact-box{border:1px solid var(--line);padding:28px}
-  .contact-box dt{color:var(--gold);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;margin-top:1.1em}
-  .contact-box dt:first-child{margin-top:0}
-  .contact-box dd{font-size:1.05rem}
-  .placeholder{background:rgba(212,168,75,.12);border:1px dashed var(--gold);padding:0 .35em;border-radius:2px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px}
+  @media(max-width:860px){.cards{grid-template-columns:1fr}}
+  .card{border:1px solid var(--line2);padding:28px;text-decoration:none;color:var(--text);display:flex;flex-direction:column;gap:.5em;transition:border-color .2s,background .2s}
+  .card:hover{border-color:var(--gold);background:rgba(212,168,75,.05)}
+  .card .k{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .card h3{font-size:1.35rem}
+  .card p{font-size:.9rem;color:var(--muted)}
+  .card .go{margin-top:auto;padding-top:.8em;font-size:.8rem;color:var(--gold);letter-spacing:.06em}
 
-  footer{padding:36px clamp(18px,6vw,96px);border-top:1px solid var(--line);font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  /* footer */
+  footer{border-top:1px solid var(--line);padding:56px var(--pad) 40px;background:#100C08}
+  .foot{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+  .foot h4{font-size:.7rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1em}
+  .foot ul{list-style:none}
+  .foot li{margin:.35em 0}
+  .foot a{color:var(--muted);text-decoration:none;font-size:.9rem}
+  .foot a:hover{color:var(--text)}
+  .foot .name{font-family:var(--serif);font-size:1.5rem}
+  .foot p{color:var(--faint);font-size:.86rem;margin-top:.5em;max-width:26em}
+  .legal{max-width:var(--max);margin:44px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.76rem;color:var(--faint)}
+  @media(max-width:760px){.foot{grid-template-columns:1fr}}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main"><span lang="el">Μετάβαση στο περιεχόμενο</span><span lang="en">Skip to content</span></a>
 
-<nav>
-  <a class="brand" href="#top"><span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></a>
-  <div class="links" id="links">
-    <a href="#about"><span lang="el">Βιογραφία</span><span lang="en">About</span></a>
-    <a href="#book"><span lang="el">Το βιβλίο</span><span lang="en">The book</span></a>
-    <a href="#saint"><span lang="el">Άγιος Θεόδωρος</span><span lang="en">Saint Theodore</span></a>
-    <a href="#works"><span lang="el">Έργα</span><span lang="en">Works</span></a>
-    <a href="#contact"><span lang="el">Επικοινωνία</span><span lang="en">Contact</span></a>
-    <div class="lang" role="group" aria-label="Language">
-      <button data-set="el" class="on">ΕΛ</button><button data-set="en">EN</button>
+<nav id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="mono">ΓΜ</span><span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></a>
+    <div class="links" id="links">
+      <a href="#about"><span lang="el">Βιογραφία</span><span lang="en">About</span></a>
+      <a href="#book"><span lang="el">Το βιβλίο</span><span lang="en">The book</span></a>
+      <a href="#saint"><span lang="el">Άγιος Θεόδωρος</span><span lang="en">Saint Theodore</span></a>
+      <a href="#videos"><span lang="el">Βίντεο</span><span lang="en">Videos</span></a>
+      <a href="#works"><span lang="el">Δημοσιεύσεις</span><span lang="en">Publications</span></a>
+      <a href="#contact"><span lang="el">Επικοινωνία</span><span lang="en">Contact</span></a>
+      <div class="lang" role="group" aria-label="Γλώσσα / Language">
+        <button data-set="el" aria-pressed="true">ΕΛ</button><button data-set="en" aria-pressed="false">EN</button>
+      </div>
     </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
   </div>
-  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
 </nav>
 
 <!-- ══ HERO ══ -->
 <header class="hero" id="top">
-  <div>
-    <div class="eyebrow"><span lang="el">Εκπαιδευτικός · Ερευνητής · Συγγραφέας</span><span lang="en">Educator · Researcher · Author</span></div>
-    <h1><span lang="el">Γιάννης<br>Μαυρομμάτης</span><span lang="en">Yiannis<br>Mavrommatis</span></h1>
-    <p class="lede">
-      <span lang="el">Από τις Πιτσινάδες των Κυθήρων. Μια ζωή στην εκπαίδευση, στην Ελλάδα, τη Βρετανία και την Αμερική, και χρόνια έρευνας στην ιστορία του Προσκυνήματος του Αγίου Θεοδώρου.</span>
-      <span lang="en">From Pitsinades, Kythera. A life in education across Greece, Britain and the United States, and years of research into the history of the Pilgrimage of Saint Theodore.</span>
-    </p>
-    <div class="cta">
-      <a class="btn solid" href="book/"><span lang="el">Διαβάστε το βιβλίο online</span><span lang="en">Read the book online</span></a>
-      <a class="btn" href="#about"><span lang="el">Βιογραφία</span><span lang="en">About the author</span></a>
-    </div>
-  </div>
-  <a class="cover" href="#book" aria-label="Άγιος Θεόδωρος Προστάτης των Κυθήρων">
-    <div class="a"><span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></div>
+  <div class="hero-in">
     <div>
-      <div class="cross">☩</div>
-      <div class="t">Άγιος Θεόδωρος<br>Προστάτης<br>των Κυθήρων</div>
+      <div class="kicker"><span lang="el">Εκπαιδευτικός · Ερευνητής · Συγγραφέας</span><span lang="en">Educator · Researcher · Author</span></div>
+      <h1><span lang="el">Γιάννης<br>Μαυρομμάτης</span><span lang="en">Yiannis<br>Mavrommatis</span></h1>
+      <p class="lede">
+        <span lang="el">Από τις Πιτσινάδες των Κυθήρων. Μια ζωή στην εκπαίδευση, στην Ελλάδα, τη Βρετανία και την Αμερική, και χρόνια έρευνας στην ιστορία του Προσκυνήματος του Αγίου Θεοδώρου.</span>
+        <span lang="en">From Pitsinades, Kythera. A life in education across Greece, Britain and the United States, and years of research into the history of the Pilgrimage of Saint Theodore.</span>
+      </p>
+      <ul class="creds">
+        <li><b><span lang="el">Διδάκτωρ Εκπαίδευσης</span><span lang="en">PhD in Education</span></b><span lang="el">Πανεπιστήμιο του Bristol</span><span lang="en">University of Bristol</span></li>
+        <li><b><span lang="el">Πάρεδρος</span><span lang="en">Advisor</span></b><span lang="el">Παιδαγωγικό Ινστιτούτο</span><span lang="en">Pedagogical Institute of Greece</span></li>
+        <li><b><span lang="el">Συντονιστής Εκπαίδευσης, 1998–2002</span><span lang="en">Education Coordinator, 1998–2002</span></b><span lang="el">Γενικό Προξενείο, Σαν Φρανσίσκο</span><span lang="en">Greek Consulate General, San Francisco</span></li>
+        <li><b><span lang="el">Συγγραφέας</span><span lang="en">Author</span></b><span lang="el">«Άγιος Θεόδωρος Προστάτης των Κυθήρων», 2025</span><span lang="en">“Agios Theodoros, Protector of Kythera”, 2025</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn solid" href="book/"><span lang="el">Διαβάστε το βιβλίο</span><span lang="en">Read the book</span> <span aria-hidden="true">→</span></a>
+        <a class="btn" href="#about"><span lang="el">Βιογραφία</span><span lang="en">Biography</span></a>
+      </div>
     </div>
-    <div class="s">Η ιστορία και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού</div>
-    <div class="y">ΑΘΗΝΑ 2025</div>
-  </a>
+    <figure class="portrait">
+      <img src="img/portrait.jpg" width="720" height="608" alt="Ο Γιάννης Μαυρομμάτης δίπλα στην Τιμία Κάρα του Οσίου Θεοδώρου">
+      <figcaption><span lang="el">Στη Μονή Οσίου Θεοδώρου · Στιγμιότυπο: TsirigoTV</span><span lang="en">At the Monastery of Saint Theodore · Still: TsirigoTV</span></figcaption>
+    </figure>
+  </div>
 </header>
 
-<!-- ══ ABOUT ══ -->
-<section id="about">
-  <div class="wrap two">
-    <div>
-      <div class="eyebrow"><span lang="el">Βιογραφία</span><span lang="en">About the author</span></div>
-      <h2><span lang="el">Από τις Πιτσινάδες στον κόσμο, και πίσω</span><span lang="en">From Pitsinades to the world, and back</span></h2>
-      <div lang="el">
-        <p>Ο Γιάννης Μαυρομμάτης γεννήθηκε και μεγάλωσε στις Πιτσινάδες των Κυθήρων, στο γειτονικό χωριό του Προσκυνήματος του Αγίου Θεοδώρου. Τελείωσε το δημοτικό στα Αρονιάδικα και το γυμνάσιο στη Χώρα, και έφυγε από το νησί στα δεκαοχτώ του.</p>
-        <p>Σπούδασε στην Παιδαγωγική Ακαδημία Λαμίας και στο Πάντειο Πανεπιστήμιο, ενώ δίδασκε σε σχολεία της Αττικής, και μετεκπαιδεύτηκε για δύο χρόνια στο Μαράσλειο Διδασκαλείο. Με υποτροφία του ΙΚΥ εκπόνησε διδακτορικό στην Εκπαίδευση στο Πανεπιστήμιο του Bristol, όπου δίδαξε επίσης για περίπου πέντε χρόνια στα ελληνικά σχολεία της πόλης.</p>
-        <p>Από το 1998 έως το 2002 υπηρέτησε ως Συντονιστής Εκπαίδευσης του Υπουργείου Παιδείας στο Γενικό Προξενείο του Σαν Φρανσίσκο, με ευθύνη τα ελληνικά σχολεία δεκατριών πολιτειών της δυτικής Αμερικής. Επιστρέφοντας στην Ελλάδα επιμόρφωσε εκπαιδευτικούς, συμμετείχε σε ομάδες συγγραφής διδακτικού υλικού και, ως Πάρεδρος του Παιδαγωγικού Ινστιτούτου, αξιολόγησε εκπαιδευτικά προγράμματα. Εργάστηκε επίσης ως εκπαιδευτής και αξιολογητής στην εκπαίδευση ενηλίκων.</p>
-        <p>Ως συνταξιούχος αφιερώθηκε στην ιστορική έρευνα. Από το 2021 είναι μέλος του Διοικητικού Συμβουλίου του Κυθηραϊκού Συνδέσμου Αθηνών.</p>
-      </div>
-      <div lang="en">
-        <p>Yiannis Mavrommatis was born and raised in Pitsinades, Kythera, the village next to the Pilgrimage of Saint Theodore. He went to primary school in Aroniadika and secondary school in Chora, and left the island at eighteen.</p>
-        <p>He trained as a teacher in Lamia and studied at Panteion University while teaching in Attica, followed by two years of postgraduate training at the Marasleio Didaskaleio. With a Greek State Scholarship (IKY) he completed a PhD in Education at the University of Bristol, where he also spent about five years teaching in the city's Greek schools.</p>
-        <p>From 1998 to 2002 he served as the Greek Ministry of Education's coordinator at the Consulate General in San Francisco, responsible for Greek schools across thirteen western US states. Back in Greece he trained teachers, worked on teams writing teaching materials and, as an Advisor (Paredros) at the Pedagogical Institute, evaluated educational programmes. He also worked as a trainer and assessor in adult education.</p>
-        <p>In retirement he has devoted himself to historical research. Since 2021 he has served on the board of the Kytherian Association of Athens.</p>
-      </div>
-    </div>
-    <div>
-      <blockquote>
-        <span lang="el">«Αιτία εκπόνησης αυτής της εργασίας είναι ο σεβασμός και η αγάπη προς τον Άγιο που αναπτύχθηκαν μέσα μου για πολλά χρόνια μεγαλώνοντας δίπλα του.»</span>
-        <span lang="en">“This work grew out of the respect and love for the Saint that developed in me over many years of growing up beside him.”</span>
-      </blockquote>
-      <p class="muted" style="font-size:.85rem;margin-top:-.8em"><span lang="el">— Από τον Πρόλογο του συγγραφέα</span><span lang="en">— From the author's preface (translated)</span></p>
-      <ul class="facts">
-        <li><span lang="el">Καταγωγή</span><span lang="en">From</span><span><span lang="el">Πιτσινάδες, Κύθηρα</span><span lang="en">Pitsinades, Kythera</span></span></li>
-        <li><span lang="el">Σπουδές</span><span lang="en">Education</span><span><span lang="el">Διδάκτωρ Εκπαίδευσης, Πανεπιστήμιο του Bristol</span><span lang="en">PhD in Education, University of Bristol</span></span></li>
-        <li><span lang="el">Δίδαξε</span><span lang="en">Taught in</span><span><span lang="el">Αθήνα · Bristol · Καλιφόρνια</span><span lang="en">Athens · Bristol · California</span></span></li>
-        <li><span lang="el">Πεδία</span><span lang="en">Fields</span><span><span lang="el">Εκπαιδευτική αξιολόγηση · Ιστορία των Κυθήρων</span><span lang="en">Educational evaluation · History of Kythera</span></span></li>
-      </ul>
-      <figure style="margin-top:2em">
-        <img src="img/procession.jpg" alt="Λιτανεία της Αγίας Κάρας του Οσίου Θεοδώρου" loading="lazy">
-        <figcaption><span lang="el">Λιτανεία της Αγίας Κάρας του Οσίου Θεοδώρου, 1970 (από το βιβλίο)</span><span lang="en">Procession of the Holy Relic of Saint Theodore, 1970 (from the book)</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+<main id="main">
 
-<!-- ══ BOOK ══ -->
-<section id="book" class="alt">
+<!-- ══ I. ABOUT ══ -->
+<section id="about">
   <div class="wrap">
-    <div class="eyebrow"><span lang="el">Το βιβλίο · 2025</span><span lang="en">The book · 2025</span></div>
-    <h2>Άγιος Θεόδωρος Προστάτης των Κυθήρων</h2>
+    <div class="sec-head reveal">
+      <span class="num">I</span>
+      <div class="eyebrow"><span lang="el">Βιογραφία</span><span lang="en">Biography</span></div>
+      <h2><span lang="el">Από τις Πιτσινάδες στον κόσμο, και πίσω</span><span lang="en">From Pitsinades to the world, and back</span></h2>
+    </div>
     <div class="two">
-      <div>
-        <p style="font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--muted);margin-bottom:1em">
-          <span lang="el">Η ιστορία και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού</span>
-          <span lang="en">The timeless contribution of the Pilgrimage to the development of the island</span>
-        </p>
+      <div class="prose reveal">
         <div lang="el">
-          <p>Το βιβλίο ξεκινά με τον βίο του Οσίου Θεοδώρου, ο οποίος με την άσκηση, την κοίμηση και τα θαύματα του ιερού του λειψάνου αγίασε τον τόπο του Προσκυνήματος. Μέσα στους αιώνες, και με την ίδρυση της Επισκοπής, ο τόπος έγινε σημαντικό θρησκευτικό, κοινωνικό και πνευματικό κέντρο των Κυθήρων.</p>
-          <p>Εξετάζονται το Χρονικό του Χειλά, ο ναός και οι επίσκοποι, οι σχέσεις αρχόντων και φτωχών χωρικών, το σχολείο που ιδρύθηκε το 1630, τα παλιά πανηγύρια, τα φυτώρια δασικών δενδρυλλίων, η Μονή του 1981 και το νέο νοσοκομείο. Το βιβλίο κλείνει με προτάσεις για την αειφόρο ανάπτυξη του Προσκυνήματος.</p>
-          <p>Βασίζεται σε αρχειακές μαρτυρίες από το Ιστορικό Αρχείο Κυθήρων, κώδικες της Μητρόπολης Κυθήρων, τη Βενετία, το Άγιον Όρος, τα Βρετανικά αποικιακά αρχεία στο Λονδίνο και βιβλιοθήκες της Αθήνας, μαζί με λεπτομερή μελέτη του κτηριακού συγκροτήματος.</p>
+          <p>Ο Γιάννης Μαυρομμάτης γεννήθηκε και μεγάλωσε στις Πιτσινάδες των Κυθήρων, στο γειτονικό χωριό του Προσκυνήματος του Αγίου Θεοδώρου. Τελείωσε το δημοτικό στα Αρονιάδικα και το γυμνάσιο στη Χώρα, και έφυγε από το νησί στα δεκαοχτώ του.</p>
+          <p>Σπούδασε στην Παιδαγωγική Ακαδημία Λαμίας και στο Πάντειο Πανεπιστήμιο, ενώ δίδασκε σε σχολεία της Αττικής, και μετεκπαιδεύτηκε για δύο χρόνια στο Μαράσλειο Διδασκαλείο. Με υποτροφία του ΙΚΥ εκπόνησε διδακτορικό στην Εκπαίδευση στο Πανεπιστήμιο του Bristol, όπου δίδαξε επίσης για περίπου πέντε χρόνια στα ελληνικά σχολεία της πόλης.</p>
+          <p>Από το 1998 έως το 2002 υπηρέτησε ως Συντονιστής Εκπαίδευσης του Υπουργείου Παιδείας στο Γενικό Προξενείο του Σαν Φρανσίσκο, με ευθύνη τα ελληνικά σχολεία δεκατριών πολιτειών της δυτικής Αμερικής. Επιστρέφοντας στην Ελλάδα επιμόρφωσε εκπαιδευτικούς, συμμετείχε σε ομάδες συγγραφής διδακτικού υλικού και, ως Πάρεδρος του Παιδαγωγικού Ινστιτούτου, αξιολόγησε εκπαιδευτικά προγράμματα. Εργάστηκε επίσης ως εκπαιδευτής και αξιολογητής στην εκπαίδευση ενηλίκων.</p>
+          <p>Ως συνταξιούχος αφιερώθηκε στην ιστορική έρευνα. Από το 2021 είναι μέλος του Διοικητικού Συμβουλίου του Κυθηραϊκού Συνδέσμου Αθηνών.</p>
         </div>
         <div lang="en">
-          <p>The book opens with the life of Saint Theodore, whose asceticism, repose and the miracles attributed to his holy relic sanctified the site of the Pilgrimage. Over the centuries, and with the founding of the episcopal see, it grew into a major religious, social and spiritual centre of Kythera.</p>
-          <p>It examines the Chronicle of Cheilas, the church and its bishops, the relationship between ruling lords and impoverished peasants, the school founded in 1630, the old festivals, the forest-sapling nurseries, the Monastery of 1981 and the new hospital. It closes with proposals for the sustainable growth of the Pilgrimage.</p>
-          <p>It draws on archival evidence from the Historical Archive of Kythera, codices of the Metropolis of Kythera, Venice, Mount Athos, the British colonial archives in London and libraries in Athens, alongside a detailed study of the buildings themselves. The book is in Greek, with an English abstract.</p>
+          <p>Yiannis Mavrommatis was born and raised in Pitsinades, Kythera, the village next to the Pilgrimage of Saint Theodore. He went to primary school in Aroniadika and secondary school in Chora, and left the island at eighteen.</p>
+          <p>He trained as a teacher in Lamia and studied at Panteion University while teaching in Attica, followed by two years of postgraduate training at the Marasleio Didaskaleio. With a Greek State Scholarship (IKY) he completed a PhD in Education at the University of Bristol, where he also spent about five years teaching in the city's Greek schools.</p>
+          <p>From 1998 to 2002 he served as the Greek Ministry of Education's coordinator at the Consulate General in San Francisco, responsible for Greek schools across thirteen western US states. Back in Greece he trained teachers, worked on teams writing teaching materials and, as an Advisor (Paredros) at the Pedagogical Institute, evaluated educational programmes. He also worked as a trainer and assessor in adult education.</p>
+          <p>In retirement he has devoted himself to historical research. Since 2021 he has served on the board of the Kytherian Association of Athens.</p>
         </div>
-        <div class="cta">
-          <a class="btn solid" href="book/"><span lang="el">Ψηφιακή έκδοση: ξεφυλλίστε το</span><span lang="en">Digital edition: flip through it</span></a>
-          <a class="btn" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Βιβλιοπωλείο Εξάντας</span><span lang="en">Exandas bookshop</span></a>
-        </div>
-        <ul class="facts">
-          <li><span lang="el">Έκδοση</span><span lang="en">Published</span><span><span lang="el">Αθήνα, 2025 · 200 σελίδες</span><span lang="en">Athens, 2025 · 200 pages · Greek</span></span></li>
-          <li><span lang="el">Επιμέλεια</span><span lang="en">Editor</span><span><span lang="el">Ρόζα Φατσέα</span><span lang="en">Roza Fatsea</span></span></li>
-          <li><span lang="el">Χορηγία</span><span lang="en">Sponsor</span><span>Aroney Found Trust</span></li>
-          <li><span lang="el">Αιγίδα</span><span lang="en">Auspices</span><span><span lang="el">Κυθηραϊκός Σύνδεσμος Αθηνών</span><span lang="en">Kytherian Association of Athens</span></span></li>
-          <li><span>ISBN</span><span>979-618-00-5948-9</span></li>
-        </ul>
       </div>
-      <div>
-        <h3><span lang="el">Περιεχόμενα</span><span lang="en">Contents</span></h3>
-        <ul class="toc">
-          <li><a lang="el">Πρόλογοι επιτίμων</a><a lang="en">Forewords</a><span>1</span></li>
-          <li><a lang="el">Πρόλογος συγγραφέα</a><a lang="en">Author's preface</a><span>4</span></li>
-          <li><a lang="el" href="book/#p=7">Εισαγωγή</a><a href="book/#p=7" lang="en">Introduction</a><span>7</span></li>
-          <li><a lang="el" href="book/#p=11">Βίος του Οσίου Θεοδώρου</a><a href="book/#p=11" lang="en">Life of Saint Theodore</a><span>11</span></li>
-          <li><a lang="el" href="book/#p=24">Το Χρονικό του Χειλά</a><a href="book/#p=24" lang="en">The Chronicle of Cheilas</a><span>24</span></li>
-          <li><a lang="el" href="book/#p=33">Ο Ναός του Αγίου Θεοδώρου</a><a href="book/#p=33" lang="en">The Church of Saint Theodore</a><span>33</span></li>
-          <li><a lang="el" href="book/#p=55">Επισκοπή στον Άγιο Θεόδωρο</a><a href="book/#p=55" lang="en">The Bishopric</a><span>55</span></li>
-          <li><a lang="el" href="book/#p=70">Το Σχολείο</a><a href="book/#p=70" lang="en">The School</a><span>70</span></li>
-          <li><a lang="el" href="book/#p=86">Εκκλησιαστικό Μουσείο</a><a href="book/#p=86" lang="en">Ecclesiastical Museum</a><span>86</span></li>
-          <li><a lang="el" href="book/#p=92">Μονή Οσίου Θεοδώρου</a><a href="book/#p=92" lang="en">Monastery of Saint Theodore</a><span>92</span></li>
-          <li><a lang="el" href="book/#p=102">Ακολουθίες και εκδόσεις</a><a href="book/#p=102" lang="en">Services and publications</a><span>102</span></li>
-          <li><a lang="el" href="book/#p=107">Το Προσκύνημα ως πολιτικό πεδίο</a><a href="book/#p=107" lang="en">The Pilgrimage as political arena</a><span>107</span></li>
-          <li><a lang="el" href="book/#p=120">Πανηγύρια και εκδηλώσεις</a><a href="book/#p=120" lang="en">Festivals and events</a><span>120</span></li>
-          <li><a lang="el" href="book/#p=129">Απόδημοι Κυθήριοι</a><a href="book/#p=129" lang="en">Kytherians abroad</a><span>129</span></li>
-          <li><a lang="el" href="book/#p=135">Φυτώρια δασικών δενδρυλλίων</a><a href="book/#p=135" lang="en">Forest-sapling nurseries</a><span>135</span></li>
-          <li><a lang="el" href="book/#p=142">Ασκληπιείο – νέο νοσοκομείο</a><a href="book/#p=142" lang="en">Asclepieion – new hospital</a><span>142</span></li>
-          <li><a lang="el" href="book/#p=147">Αειφόρος ανάπτυξη</a><a href="book/#p=147" lang="en">Sustainable development</a><span>147</span></li>
-          <li><a lang="el" href="book/#p=150">Επίλογος</a><a href="book/#p=150" lang="en">Epilogue</a><span>150</span></li>
-          <li><a lang="el" href="book/#p=154">Παραρτήματα</a><a href="book/#p=154" lang="en">Appendices</a><span>154</span></li>
-          <li><a lang="el" href="book/#p=178">Βιβλιογραφία</a><a href="book/#p=178" lang="en">Bibliography</a><span>178</span></li>
-          <li><a href="book/#p=188">Abstract</a><span>188</span></li>
-          <li><a lang="el" href="book/#p=190">Ευρετήριο</a><a href="book/#p=190" lang="en">Index</a><span>190</span></li>
-        </ul>
+      <div class="reveal">
+        <blockquote>
+          <span lang="el">«Αιτία εκπόνησης αυτής της εργασίας είναι ο σεβασμός και η αγάπη προς τον Άγιο που αναπτύχθηκαν μέσα μου για πολλά χρόνια μεγαλώνοντας δίπλα του.»</span>
+          <span lang="en">“This work grew out of the respect and love for the Saint that developed in me over many years of growing up beside him.”</span>
+          <cite><span lang="el">— Από τον Πρόλογο του συγγραφέα</span><span lang="en">— From the author's preface (translated)</span></cite>
+        </blockquote>
+        <ol class="career">
+          <li><span class="yr"><span lang="el">Κύθηρα</span><span lang="en">Kythera</span></span><span><b><span lang="el">Πιτσινάδες · Αρονιάδικα · Χώρα</span><span lang="en">Pitsinades · Aroniadika · Chora</span></b><span class="d"><span lang="el">Παιδικά και σχολικά χρόνια</span><span lang="en">Childhood and school years</span></span></span></li>
+          <li><span class="yr"><span lang="el">Αθήνα</span><span lang="en">Athens</span></span><span><b><span lang="el">Δάσκαλος στην Αττική</span><span lang="en">Teacher in Attica</span></b><span class="d"><span lang="el">Λαμία, Πάντειο, Μαράσλειο Διδασκαλείο</span><span lang="en">Lamia, Panteion, Marasleio Didaskaleio</span></span></span></li>
+          <li><span class="yr">Bristol</span><span><b><span lang="el">Διδακτορικό στην Εκπαίδευση</span><span lang="en">PhD in Education</span></b><span class="d"><span lang="el">Υπότροφος ΙΚΥ · δίδαξε στα ελληνικά σχολεία</span><span lang="en">IKY scholar · taught in the Greek schools</span></span></span></li>
+          <li><span class="yr">1998–2002</span><span><b><span lang="el">Σαν Φρανσίσκο</span><span lang="en">San Francisco</span></b><span class="d"><span lang="el">Συντονιστής ελληνικών σχολείων σε 13 πολιτείες</span><span lang="en">Coordinator of Greek schools in 13 states</span></span></span></li>
+          <li><span class="yr"><span lang="el">Ελλάδα</span><span lang="en">Greece</span></span><span><b><span lang="el">Παιδαγωγικό Ινστιτούτο</span><span lang="en">Pedagogical Institute</span></b><span class="d"><span lang="el">Πάρεδρος, αξιολόγηση προγραμμάτων, επιμόρφωση</span><span lang="en">Advisor, programme evaluation, teacher training</span></span></span></li>
+          <li><span class="yr">2025</span><span><b><span lang="el">Άγιος Θεόδωρος Προστάτης των Κυθήρων</span><span lang="en">Agios Theodoros, Protector of Kythera</span></b><span class="d"><span lang="el">Η ιστορία του Προσκυνήματος</span><span lang="en">A history of the Pilgrimage</span></span></span></li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ SAINT & KYTHERA ══ -->
+<!-- ══ II. BOOK ══ -->
+<section id="book" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">II</span>
+      <div class="eyebrow"><span lang="el">Το βιβλίο · 2025</span><span lang="en">The book · 2025</span></div>
+      <h2>Άγιος Θεόδωρος Προστάτης των Κυθήρων</h2>
+    </div>
+    <div class="book-grid">
+      <div class="reveal">
+        <a class="cover" href="book/" aria-label="Άνοιγμα της ψηφιακής έκδοσης">
+          <div class="a">Γιάννης Μαυρομμάτης</div>
+          <div>
+            <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M11 1h4v7h7v4h-7v13h-4V12H4V8h7z" fill="#D4A84B"/></svg>
+            <div class="t">Άγιος Θεόδωρος<br>Προστάτης<br>των Κυθήρων</div>
+          </div>
+          <div class="s">Η ιστορία και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού</div>
+          <div class="y">ΑΘΗΝΑ 2025</div>
+        </a>
+      </div>
+      <div class="reveal">
+        <p class="subtitle"><span lang="el">Η ιστορία και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού</span><span lang="en">The timeless contribution of the Pilgrimage to the development of the island</span></p>
+        <div class="prose">
+          <div lang="el">
+            <p>Το βιβλίο ξεκινά με τον βίο του Οσίου Θεοδώρου, ο οποίος με την άσκηση, την κοίμηση και τα θαύματα του ιερού του λειψάνου αγίασε τον τόπο του Προσκυνήματος. Μέσα στους αιώνες, και με την ίδρυση της Επισκοπής, ο τόπος έγινε σημαντικό θρησκευτικό, κοινωνικό και πνευματικό κέντρο των Κυθήρων.</p>
+            <p>Εξετάζονται το Χρονικό του Χειλά, ο ναός και οι επίσκοποι, οι σχέσεις αρχόντων και φτωχών χωρικών, το σχολείο που ιδρύθηκε το 1630, τα παλιά πανηγύρια, τα φυτώρια δασικών δενδρυλλίων, η Μονή του 1981 και το νέο νοσοκομείο. Βασίζεται σε αρχειακές μαρτυρίες από το Ιστορικό Αρχείο Κυθήρων, κώδικες της Μητρόπολης, τη Βενετία, το Άγιον Όρος, τα Βρετανικά αποικιακά αρχεία στο Λονδίνο και βιβλιοθήκες της Αθήνας.</p>
+          </div>
+          <div lang="en">
+            <p>The book opens with the life of Saint Theodore, whose asceticism, repose and the miracles attributed to his holy relic sanctified the site of the Pilgrimage. Over the centuries, and with the founding of the episcopal see, it grew into a major religious, social and spiritual centre of Kythera.</p>
+            <p>It examines the Chronicle of Cheilas, the church and its bishops, the relationship between ruling lords and impoverished peasants, the school founded in 1630, the old festivals, the forest-sapling nurseries, the Monastery of 1981 and the new hospital. It draws on the Historical Archive of Kythera, the codices of the Metropolis, Venice, Mount Athos, the British colonial archives in London and libraries in Athens. The book is in Greek, with an English abstract.</p>
+          </div>
+        </div>
+        <div class="cta">
+          <a class="btn solid" href="book/"><span lang="el">Ψηφιακή έκδοση</span><span lang="en">Digital edition</span> <span aria-hidden="true">→</span></a>
+          <a class="btn" href="book/#p=188"><span lang="el">Περίληψη στα αγγλικά</span><span lang="en">English abstract</span></a>
+          <a class="btn" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Αγορά · Εξάντας</span><span lang="en">Buy · Exandas</span></a>
+        </div>
+        <div class="rule"></div>
+        <div class="two" style="grid-template-columns:1fr 1fr;gap:40px">
+          <ul class="facts">
+            <li><span lang="el">Έκδοση</span><span lang="en">Published</span><span><span lang="el">Αθήνα, 2025 · 200 σελ.</span><span lang="en">Athens, 2025 · 200 pp.</span></span></li>
+            <li><span lang="el">Επιμέλεια</span><span lang="en">Editor</span><span><span lang="el">Ρόζα Φατσέα</span><span lang="en">Roza Fatsea</span></span></li>
+            <li><span lang="el">Χορηγία</span><span lang="en">Sponsor</span><span>Aroney Found Trust</span></li>
+            <li><span lang="el">Αιγίδα</span><span lang="en">Auspices</span><span><span lang="el">Κυθηραϊκός Σύνδεσμος Αθηνών</span><span lang="en">Kytherian Association of Athens</span></span></li>
+            <li><span>ISBN</span><span>979-618-00-5948-9</span></li>
+          </ul>
+          <div>
+            <div class="eyebrow" style="margin-bottom:.4em"><span lang="el">Περιεχόμενα</span><span lang="en">Contents</span></div>
+            <ul class="toc" style="columns:1">
+              <li><a href="book/#p=7"><b lang="el" style="font-weight:300">Εισαγωγή</b><b lang="en" style="font-weight:300">Introduction</b><span>7</span></a></li>
+              <li><a href="book/#p=11"><b lang="el" style="font-weight:300">Βίος του Οσίου Θεοδώρου</b><b lang="en" style="font-weight:300">Life of Saint Theodore</b><span>11</span></a></li>
+              <li><a href="book/#p=24"><b lang="el" style="font-weight:300">Το Χρονικό του Χειλά</b><b lang="en" style="font-weight:300">The Chronicle of Cheilas</b><span>24</span></a></li>
+              <li><a href="book/#p=33"><b lang="el" style="font-weight:300">Ο Ναός του Αγίου Θεοδώρου</b><b lang="en" style="font-weight:300">The Church of Saint Theodore</b><span>33</span></a></li>
+              <li><a href="book/#p=55"><b lang="el" style="font-weight:300">Επισκοπή στον Άγιο Θεόδωρο</b><b lang="en" style="font-weight:300">The Bishopric</b><span>55</span></a></li>
+              <li><a href="book/#p=70"><b lang="el" style="font-weight:300">Το Σχολείο</b><b lang="en" style="font-weight:300">The School</b><span>70</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <details style="margin-top:1.4em">
+          <summary style="cursor:pointer;color:var(--gold);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase"><span lang="el">Όλα τα κεφάλαια</span><span lang="en">All chapters</span></summary>
+          <ul class="toc">
+            <li><a href="book/#p=86"><b lang="el" style="font-weight:300">Εκκλησιαστικό Μουσείο</b><b lang="en" style="font-weight:300">Ecclesiastical Museum</b><span>86</span></a></li>
+            <li><a href="book/#p=92"><b lang="el" style="font-weight:300">Μονή Οσίου Θεοδώρου</b><b lang="en" style="font-weight:300">Monastery of Saint Theodore</b><span>92</span></a></li>
+            <li><a href="book/#p=102"><b lang="el" style="font-weight:300">Ακολουθίες και εκδόσεις</b><b lang="en" style="font-weight:300">Services and publications</b><span>102</span></a></li>
+            <li><a href="book/#p=107"><b lang="el" style="font-weight:300">Το Προσκύνημα ως πολιτικό πεδίο</b><b lang="en" style="font-weight:300">The Pilgrimage as political arena</b><span>107</span></a></li>
+            <li><a href="book/#p=120"><b lang="el" style="font-weight:300">Πανηγύρια και εκδηλώσεις</b><b lang="en" style="font-weight:300">Festivals and events</b><span>120</span></a></li>
+            <li><a href="book/#p=129"><b lang="el" style="font-weight:300">Απόδημοι Κυθήριοι</b><b lang="en" style="font-weight:300">Kytherians abroad</b><span>129</span></a></li>
+            <li><a href="book/#p=135"><b lang="el" style="font-weight:300">Φυτώρια δασικών δενδρυλλίων</b><b lang="en" style="font-weight:300">Forest-sapling nurseries</b><span>135</span></a></li>
+            <li><a href="book/#p=142"><b lang="el" style="font-weight:300">Ασκληπιείο – νέο νοσοκομείο</b><b lang="en" style="font-weight:300">Asclepieion – new hospital</b><span>142</span></a></li>
+            <li><a href="book/#p=147"><b lang="el" style="font-weight:300">Αειφόρος ανάπτυξη</b><b lang="en" style="font-weight:300">Sustainable development</b><span>147</span></a></li>
+            <li><a href="book/#p=150"><b lang="el" style="font-weight:300">Επίλογος</b><b lang="en" style="font-weight:300">Epilogue</b><span>150</span></a></li>
+            <li><a href="book/#p=154"><b lang="el" style="font-weight:300">Παραρτήματα</b><b lang="en" style="font-weight:300">Appendices</b><span>154</span></a></li>
+            <li><a href="book/#p=178"><b lang="el" style="font-weight:300">Βιβλιογραφία</b><b lang="en" style="font-weight:300">Bibliography</b><span>178</span></a></li>
+            <li><a href="book/#p=188"><b style="font-weight:300">Abstract</b><span>188</span></a></li>
+            <li><a href="book/#p=190"><b lang="el" style="font-weight:300">Ευρετήριο</b><b lang="en" style="font-weight:300">Index</b><span>190</span></a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ III. SAINT & KYTHERA ══ -->
 <section id="saint">
   <div class="wrap">
-    <div class="eyebrow"><span lang="el">Ο Άγιος Θεόδωρος και τα Κύθηρα</span><span lang="en">Saint Theodore &amp; Kythera</span></div>
-    <h2><span lang="el">Χίλια χρόνια στο κέντρο του νησιού</span><span lang="en">A thousand years at the heart of the island</span></h2>
+    <div class="sec-head reveal">
+      <span class="num">III</span>
+      <div class="eyebrow"><span lang="el">Ο Άγιος Θεόδωρος και τα Κύθηρα</span><span lang="en">Saint Theodore &amp; Kythera</span></div>
+      <h2><span lang="el">Χίλια χρόνια στο κέντρο του νησιού</span><span lang="en">A thousand years at the heart of the island</span></h2>
+    </div>
     <div class="two">
-      <div>
-        <p lang="el">Ο Όσιος Θεόδωρος γεννήθηκε στην Κορώνη στα τέλη του 9ου αιώνα και έφτασε στα Κύθηρα γύρω στο 921, όταν το νησί είχε σχεδόν ερημωθεί από τις επιδρομές των πειρατών. Έζησε ως ασκητής και εκοιμήθη εκεί λίγο αργότερα. Στον τόπο της άσκησής του χτίστηκε ναός, έδρα της Επισκοπής για αιώνες, και γύρω του αναπτύχθηκε η ζωή του νησιού. Σήμερα η Τιμία Κάρα του φυλάσσεται στη Μονή που φέρει το όνομά του, και η μνήμη του τιμάται κάθε Μάιο.</p>
-        <p lang="en">Saint Theodore was born in Koroni at the end of the 9th century and came to Kythera around 921, when pirate raids had left the island almost deserted. He lived there as an ascetic and died soon after. A church rose on the site of his asceticism, seat of the bishopric for centuries, and the island's life grew around it. Today his holy relic is kept in the monastery that bears his name, and his feast is celebrated every May.</p>
-        <figure style="margin-top:2em">
-          <img src="img/school-1960.jpg" alt="Το ερειπωμένο σχολείο του Αγίου Θεοδώρου, 1960" loading="lazy">
-          <figcaption><span lang="el">Το ερειπωμένο σχολείο από νοτιοδυτικά, φωτογραφία 1960 (από το βιβλίο)</span><span lang="en">The ruined school seen from the south-west, photographed in 1960 (from the book)</span></figcaption>
+      <div class="reveal">
+        <div class="prose">
+          <p lang="el">Ο Όσιος Θεόδωρος γεννήθηκε στην Κορώνη στα τέλη του 9ου αιώνα και έφτασε στα Κύθηρα γύρω στο 921, όταν το νησί είχε σχεδόν ερημωθεί από τις επιδρομές των πειρατών. Έζησε εκεί ως ασκητής. Στον τόπο της άσκησής του χτίστηκε ναός, έδρα της Επισκοπής για αιώνες, και γύρω του αναπτύχθηκε η ζωή του νησιού. Σήμερα η Τιμία Κάρα του φυλάσσεται στη Μονή που φέρει το όνομά του, και η μνήμη του τιμάται κάθε Μάιο.</p>
+          <p lang="en">Saint Theodore was born in Koroni at the end of the 9th century and came to Kythera around 921, when pirate raids had left the island almost deserted. He lived there as an ascetic. A church rose on the site of his asceticism, seat of the bishopric for centuries, and the island's life grew around it. Today his holy relic is kept in the monastery that bears his name, and his feast is celebrated every May.</p>
+        </div>
+        <figure style="margin-top:2.2em">
+          <img src="img/school-1960.jpg" alt="Το ερειπωμένο σχολείο του Αγίου Θεοδώρου, 1960" loading="lazy" width="1400" height="852">
+          <figcaption><span lang="el">Το ερειπωμένο σχολείο από νοτιοδυτικά, 1960. Από το βιβλίο.</span><span lang="en">The ruined school from the south-west, 1960. From the book.</span></figcaption>
         </figure>
       </div>
-      <ol class="timeline">
+      <ol class="timeline reveal">
         <li><span class="yr">~921</span><span><span lang="el">Ο Όσιος Θεόδωρος φτάνει στα σχεδόν έρημα Κύθηρα.</span><span lang="en">Theodore arrives on a near-deserted Kythera.</span></span></li>
         <li><span class="yr"><span lang="el">Βυζ.</span><span lang="en">Byz.</span></span><span><span lang="el">Οι Βυζαντινοί χτίζουν μεγαλοπρεπή ναό προς τιμήν του και ιδρύεται η Επισκοπή.</span><span lang="en">The Byzantines build a fine church in his honour and the bishopric is founded.</span></span></li>
         <li><span class="yr">1630</span><span><span lang="el">Οι επίσκοποι Κατελιάνος και Βαλεριάνος ιδρύουν σεμινάριο που λειτουργεί και ως σχολείο για τα παιδιά του λαού.</span><span lang="en">Bishops Katelianos and Valerianos found a seminary that also teaches the common people's children to read.</span></span></li>
         <li><span class="yr">1799</span><span><span lang="el">Στο πανηγύρι του Αγίου η οργή των χωρικών ξεσπά στον φόνο δύο αρχόντων.</span><span lang="en">At the Saint's festival, peasant anger erupts in the killing of two lords.</span></span></li>
         <li><span class="yr">1800s</span><span><span lang="el">Επί Αγγλοκρατίας λειτουργεί αλληλοδιδακτικό σχολείο.</span><span lang="en">Under British rule it runs as a mutual-teaching school.</span></span></li>
-        <li><span class="yr">1960s</span><span><span lang="el">Ο Μητροπολίτης Μελέτιος και ο George Kocsma δημιουργούν φυτώρια δασικών δενδρυλλίων, με δεκάδες Κυθήριους εργαζόμενους.</span><span lang="en">Metropolitan Meletios and George Kocsma set up forest-sapling nurseries, employing dozens of Kytherians.</span></span></li>
+        <li><span class="yr">1960s</span><span><span lang="el">Ο Μητροπολίτης Μελέτιος και ο George Kocsma δημιουργούν φυτώρια δασικών δενδρυλλίων.</span><span lang="en">Metropolitan Meletios and George Kocsma set up forest-sapling nurseries.</span></span></li>
         <li><span class="yr">1981</span><span><span lang="el">Ιδρύεται η ανδρική Μονή Οσίου Θεοδώρου· αναστηλώνεται το σχολείο.</span><span lang="en">The male Monastery of Saint Theodore is founded; the school is restored.</span></span></li>
         <li><span class="yr">2006</span><span><span lang="el">Νέο νοσοκομείο σε γη που δώρισε η Μονή, κοντά σε αρχαίο Ασκληπιείο.</span><span lang="en">A new hospital opens on land donated by the Monastery, near an ancient Asclepieion.</span></span></li>
       </ol>
@@ -307,110 +421,207 @@
   </div>
 </section>
 
-<!-- ══ WORKS ══ -->
-<section id="works" class="alt">
+<!-- ══ IV. VIDEOS ══ -->
+<section id="videos" class="alt">
   <div class="wrap">
-    <div class="eyebrow"><span lang="el">Έργα, άρθρα &amp; ομιλίες</span><span lang="en">Writing, articles &amp; talks</span></div>
-    <h2><span lang="el">Έργο</span><span lang="en">Selected work</span></h2>
-    <div class="works">
-      <article class="work feature">
-        <img src="img/page-0000.jpg" alt="Περιεχόμενα του βιβλίου" loading="lazy" style="border:1px solid var(--line)">
-        <div>
-          <span class="k"><span lang="el">Βιβλίο · 2025</span><span lang="en">Book · 2025</span></span>
-          <h3>Άγιος Θεόδωρος Προστάτης των Κυθήρων</h3>
-          <p><span lang="el">Η πρώτη ολοκληρωμένη ιστορία του Προσκυνήματος, από τον 10ο αιώνα ως σήμερα. Παρουσιάστηκε στις 11 Αυγούστου 2025 στο προαύλιο του Οσίου Θεοδώρου.</span><span lang="en">A history of the Pilgrimage from the 10th century to the present. Launched on 11 August 2025 in the courtyard of Saint Theodore.</span></p>
-          <a href="book/"><span lang="el">Ψηφιακή έκδοση →</span><span lang="en">Digital edition →</span></a>
+    <div class="sec-head reveal">
+      <span class="num">IV</span>
+      <div class="eyebrow"><span lang="el">Βίντεο</span><span lang="en">Videos</span></div>
+      <h2><span lang="el">Ομιλίες και παρουσιάσεις</span><span lang="en">Talks and presentations</span></h2>
+    </div>
+    <div class="videos reveal">
+      <article class="video">
+        <button class="player" data-yt="zzILSuG5Nl8" style="background-image:url('img/yt-zzILSuG5Nl8.jpg')" aria-label="Αναπαραγωγή: Σύντομη ιστορία Οσίου Θεοδώρου Κυθήρων">
+          <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
+        </button>
+        <div class="meta">
+          <h3>Σύντομη ιστορία Οσίου Θεοδώρου Κυθήρων</h3>
+          <p><span lang="el">Ο συγγραφέας αφηγείται την ιστορία του Προσκυνήματος, δίπλα στην Τιμία Κάρα του Αγίου.</span><span lang="en">The author tells the story of the Pilgrimage beside the Saint's holy relic.</span></p>
         </div>
       </article>
-      <article class="work">
-        <span class="k"><span lang="el">Ομιλία · 2017</span><span lang="en">Talk · 2017</span></span>
-        <h3><span lang="el">Άγιος Θεόδωρος, Προστάτης των Κυθήρων: η ιστορία του και η επίδρασή του στη ζωή του νησιού</span><span lang="en">Saint Theodoros, Protector of Kythera: his story and influence on Kytherian life</span></h3>
-        <p><span lang="el">30 Ιουλίου 2017, προαύλιο του Αγίου Θεοδώρου. Παρουσίαση των δύο χειρογράφων, του Βίου του Οσίου και του Χρονικού του Χειλά, και της ιστορίας της Επισκοπής.</span><span lang="en">30 July 2017, Saint Theodore courtyard. On the two manuscripts, the Life of the Saint and the Chronicle of Cheilas, and the history of the bishopric.</span></p>
-        <a href="https://www.kythera-family.net/en/culture/religion/saint-theodoros-protector-of-kythera" target="_blank" rel="noopener">kythera-family.net →</a>
-      </article>
-      <article class="work">
-        <span class="k"><span lang="el">Άρθρο · 2011</span><span lang="en">Article · 2011</span></span>
-        <h3><span lang="el">Ναός Σωτήρος Αρονιαδίκων: 100 χρόνια</span><span lang="en">Sotiras Church, Aroniadika: 100-year anniversary</span></h3>
-        <p><span lang="el">Χρονικό του εορτασμού των εκατό χρόνων του ναού του Σωτήρος στα Αρονιάδικα, στις 7 Αυγούστου 2011.</span><span lang="en">An account of the church's centenary celebration in Aroniadika on 7 August 2011.</span></p>
-        <a href="https://kythera-family.net/en/culture/current-affairs/sotiras-church-aroniadika-100-year-anniversary" target="_blank" rel="noopener">kythera-family.net →</a>
-      </article>
-      <article class="work">
-        <span class="k"><span lang="el">Άρθρο · 2018</span><span lang="en">Article · 2018</span></span>
-        <h3><span lang="el">Σύνοψη της ιστορίας του Προσκυνήματος</span><span lang="en">A short history of the Pilgrimage</span></h3>
-        <p><span lang="el">Δημοσιεύθηκε στη θερινή έκδοση των Κυθήρων.</span><span lang="en">Published in the Kythera summer edition.</span></p>
-      </article>
-      <article class="work">
-        <span class="k"><span lang="el">Άρθρο · 2024</span><span lang="en">Article · 2024</span></span>
-        <h3><span lang="el">Ο Άγιος Θεόδωρος των Κυθήρων</span><span lang="en">Saint Theodore of Kythera</span></h3>
-        <p><span lang="el">Άρθρο σε περιοδικό για τον Πανάγιο Τάφο.</span><span lang="en">An article in a periodical on the Holy Sepulchre.</span></p>
-      </article>
-      <article class="work">
-        <span class="k"><span lang="el">Ομιλίες · 2000 –</span><span lang="en">Talks · 2000 –</span></span>
-        <h3><span lang="el">Οι Κυθήριοι της Αμερικής</span><span lang="en">Kytherians in America</span></h3>
-        <p><span lang="el">Παρουσίαση στο Διεθνές Συνέδριο του Δήμου Κυθήρων (2000) και αργότερα στην Κυθηραϊκή Αδελφότητα Πειραιά, σε συνεργασία με τον καθηγητή Θεόδωρο Σουγιάννη (University of Illinois). Συμμετοχές σε συμπόσια του Ινστιτούτου Κυθηραϊσμού.</span><span lang="en">Presented at the Municipality of Kythera's International Conference (2000) and later to the Kytherian Brotherhood of Piraeus, with Professor Theodore Sougiannis (University of Illinois). Papers at symposia of the Institute of Kytherian Studies.</span></p>
-      </article>
-      <article class="work">
-        <span class="k"><span lang="el">Επιστημονικά άρθρα</span><span lang="en">Academic papers</span></span>
-        <h3><span lang="el">Εκπαιδευτική αξιολόγηση</span><span lang="en">Educational evaluation</span></h3>
-        <p><span lang="el">Άρθρα στα ελληνικά και τα αγγλικά, κυρίως για την αξιολόγηση στην εκπαίδευση, και διδακτορική διατριβή στο Πανεπιστήμιο του Bristol.</span><span lang="en">Articles in Greek and English, mainly on assessment in education, and a doctoral thesis at the University of Bristol.</span></p>
-      </article>
+      <div class="side">
+        <article class="video">
+          <button class="player" data-yt="Mn7jsQQXkRg" style="background-image:url('img/yt-Mn7jsQQXkRg.jpg')" aria-label="Αναπαραγωγή: Ιστορία Οσίου Θεοδώρου Κυθήρων">
+            <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
+          </button>
+          <div class="meta">
+            <h3>Ιστορία Οσίου Θεοδώρου Κυθήρων</h3>
+            <p><span lang="el">Ομιλία του Γιάννη Μαυρομμάτη για την ιστορία του Αγίου και του Προσκυνήματος.</span><span lang="en">A talk on the history of the Saint and the Pilgrimage (in Greek).</span></p>
+          </div>
+        </article>
+        <article class="video">
+          <button class="player" data-yt="4CgxCYVaA0k" style="background-image:url('img/yt-4CgxCYVaA0k.jpg')" aria-label="Play: Symposium Kytheraismos Australia, November 2022">
+            <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
+          </button>
+          <div class="meta">
+            <h3><span lang="el">Συμπόσιο Κυθηραϊσμού, Αυστραλία</span><span lang="en">Kytheraismos Symposium, Australia</span></h3>
+            <p><span lang="el">Νοέμβριος 2022</span><span lang="en">November 2022</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+    <p style="margin-top:28px"><a class="btn" href="https://www.youtube.com/@ioannismavrommatis5253" target="_blank" rel="noopener"><span lang="el">Όλα τα βίντεο στο YouTube</span><span lang="en">All videos on YouTube</span> <span aria-hidden="true">↗</span></a></p>
+  </div>
+</section>
+
+<!-- ══ V. PUBLICATIONS ══ -->
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">V</span>
+      <div class="eyebrow"><span lang="el">Δημοσιεύσεις &amp; ομιλίες</span><span lang="en">Publications &amp; talks</span></div>
+      <h2><span lang="el">Έργο</span><span lang="en">Selected work</span></h2>
+    </div>
+    <div class="pubs reveal">
+      <h3><span lang="el">Βιβλία</span><span lang="en">Books</span></h3>
+      <ol>
+        <li><span class="yr">2025</span><span><span class="ti">Άγιος Θεόδωρος Προστάτης των Κυθήρων</span><span class="ve"><span lang="el">Η ιστορία και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού. Αθήνα, 200 σελ.</span><span lang="en">The history and lasting contribution of the monastery to the island. Athens, 200 pp. (Greek, with English abstract)</span></span></span><a class="ln" href="book/"><span lang="el">Ανάγνωση</span><span lang="en">Read</span> →</a></li>
+      </ol>
+
+      <h3><span lang="el">Άρθρα</span><span lang="en">Articles</span></h3>
+      <ol>
+        <li><span class="yr">2024</span><span><span class="ti"><span lang="el">Ο Άγιος Θεόδωρος των Κυθήρων</span><span lang="en">Saint Theodore of Kythera</span></span><span class="ve"><span lang="el">Περιοδικό για τον Πανάγιο Τάφο</span><span lang="en">Periodical on the Holy Sepulchre</span></span></span><span></span></li>
+        <li><span class="yr">2018</span><span><span class="ti"><span lang="el">Σύνοψη της ιστορίας του Προσκυνήματος</span><span lang="en">A short history of the Pilgrimage</span></span><span class="ve"><span lang="el">Θερινή έκδοση των Κυθήρων</span><span lang="en">Kythera summer edition</span></span></span><span></span></li>
+        <li><span class="yr">2011</span><span><span class="ti"><span lang="el">Ναός Σωτήρος Αρονιαδίκων: 100 χρόνια</span><span lang="en">Sotiras Church, Aroniadika: 100-year anniversary</span></span><span class="ve">kythera-family.net</span></span><a class="ln" href="https://kythera-family.net/en/culture/current-affairs/sotiras-church-aroniadika-100-year-anniversary" target="_blank" rel="noopener"><span lang="el">Άρθρο</span><span lang="en">Article</span> ↗</a></li>
+      </ol>
+
+      <h3><span lang="el">Ομιλίες</span><span lang="en">Talks</span></h3>
+      <ol>
+        <li><span class="yr">2025</span><span><span class="ti"><span lang="el">Παρουσίαση του βιβλίου</span><span lang="en">Book launch</span></span><span class="ve"><span lang="el">Προαύλιο Οσίου Θεοδώρου, Κύθηρα · Κυθηραϊκός Σύνδεσμος Αθηνών</span><span lang="en">Courtyard of Saint Theodore, Kythera · Kytherian Association of Athens</span></span></span><span></span></li>
+        <li><span class="yr">2022</span><span><span class="ti"><span lang="el">Συμπόσιο Κυθηραϊσμού</span><span lang="en">Kytheraismos Symposium</span></span><span class="ve"><span lang="el">Αυστραλία, Νοέμβριος 2022</span><span lang="en">Australia, November 2022</span></span></span><a class="ln" href="https://www.youtube.com/watch?v=4CgxCYVaA0k" target="_blank" rel="noopener"><span lang="el">Βίντεο</span><span lang="en">Video</span> ↗</a></li>
+        <li><span class="yr">2017</span><span><span class="ti"><span lang="el">Άγιος Θεόδωρος, Προστάτης των Κυθήρων: η ιστορία του και η επίδρασή του στη ζωή του νησιού</span><span lang="en">Saint Theodoros, Protector of Kythera: his story and influence on Kytherian life</span></span><span class="ve"><span lang="el">Προαύλιο Αγίου Θεοδώρου, 30 Ιουλίου 2017</span><span lang="en">Saint Theodore courtyard, 30 July 2017</span></span></span><a class="ln" href="https://www.kythera-family.net/en/culture/religion/saint-theodoros-protector-of-kythera" target="_blank" rel="noopener"><span lang="el">Περίληψη</span><span lang="en">Report</span> ↗</a></li>
+        <li><span class="yr">2000</span><span><span class="ti"><span lang="el">Οι Κυθήριοι της Αμερικής</span><span lang="en">Kytherians in America</span></span><span class="ve"><span lang="el">Διεθνές Συνέδριο Δήμου Κυθήρων · με τον καθ. Θεόδωρο Σουγιάννη (University of Illinois)</span><span lang="en">International Conference of the Municipality of Kythera · with Prof. Theodore Sougiannis (University of Illinois)</span></span></span><span></span></li>
+      </ol>
+
+      <h3><span lang="el">Επιστημονικό έργο</span><span lang="en">Academic</span></h3>
+      <ol>
+        <li><span class="yr">—</span><span><span class="ti"><span lang="el">Αξιολόγηση στην εκπαίδευση</span><span lang="en">Educational evaluation</span></span><span class="ve"><span lang="el">Διδακτορική διατριβή, Πανεπιστήμιο του Bristol, και άρθρα στα ελληνικά και τα αγγλικά</span><span lang="en">Doctoral thesis, University of Bristol, and articles in Greek and English</span></span></span><span></span></li>
+      </ol>
     </div>
 
-    <div class="event">
+    <div class="event reveal">
       <div class="date"><b>11</b><small><span lang="el">Αυγ 2025</span><span lang="en">Aug 2025</span></small></div>
       <div>
-        <span class="k eyebrow"><span lang="el">Παρουσίαση βιβλίου</span><span lang="en">Book launch</span></span>
-        <h3 style="margin-top:.3em"><span lang="el">Προαύλιο Οσίου Θεοδώρου, Κύθηρα</span><span lang="en">Courtyard of Saint Theodore, Kythera</span></h3>
+        <div class="eyebrow"><span lang="el">Παρουσίαση βιβλίου</span><span lang="en">Book launch</span></div>
+        <h3 style="margin:.3em 0 .4em"><span lang="el">Προαύλιο Οσίου Θεοδώρου, Κύθηρα</span><span lang="en">Courtyard of Saint Theodore, Kythera</span></h3>
         <p class="muted"><span lang="el">Διοργάνωση: Κυθηραϊκός Σύνδεσμος Αθηνών. Ομιλητές: Θεόδωρος Κουκούλης και Κοσμάς Μεγαλοκονόμος. Ο συγγραφέας μίλησε για την πορεία της έρευνάς του, και ο Μητροπολίτης Κυθήρων και Αντικυθήρων έκλεισε την εκδήλωση.</span><span lang="en">Organised by the Kytherian Association of Athens. Speakers: Theodoros Koukoulis and Kosmas Megalokonomos. The author spoke about his research, and the Metropolitan of Kythera and Antikythera closed the evening.</span></p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ CONTACT ══ -->
-<section id="contact">
-  <div class="wrap two">
-    <div>
+<!-- ══ VI. CONTACT ══ -->
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">VI</span>
       <div class="eyebrow"><span lang="el">Επικοινωνία</span><span lang="en">Contact</span></div>
-      <h2><span lang="el">Για το βιβλίο, ομιλίες ή έρευνα</span><span lang="en">About the book, talks or research</span></h2>
-      <p class="muted"><span lang="el">Για αντίτυπα, παρουσιάσεις, πληροφορίες ή υλικό για την ιστορία των Κυθήρων, επικοινωνήστε με τον συγγραφέα.</span><span lang="en">For copies, talks, questions or material on the history of Kythera, get in touch with the author.</span></p>
+      <h2><span lang="el">Το βιβλίο, οι ομιλίες, η έρευνα</span><span lang="en">The book, talks and research</span></h2>
     </div>
-    <dl class="contact-box">
-      <dt><span lang="el">Αγορά βιβλίου</span><span lang="en">Buy the book</span></dt>
-      <dd><a href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Βιβλιοπωλείο Εξάντας</span><span lang="en">Exandas bookshop</span></a></dd>
-      <dt><span lang="el">Ψηφιακή έκδοση</span><span lang="en">Digital edition</span></dt>
-      <dd><a href="book/">Ψηφιακή έκδοση / Digital edition</a></dd>
-    </dl>
+    <div class="cards reveal">
+      <a class="card" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener">
+        <span class="k"><span lang="el">Αγορά</span><span lang="en">Buy</span></span>
+        <h3><span lang="el">Βιβλιοπωλείο Εξάντας</span><span lang="en">Exandas bookshop</span></h3>
+        <p><span lang="el">Το έντυπο βιβλίο διατίθεται από το βιβλιοπωλείο Εξάντας.</span><span lang="en">The printed book is available from the Exandas bookshop.</span></p>
+        <span class="go">exandas.com.gr ↗</span>
+      </a>
+      <a class="card" href="book/">
+        <span class="k"><span lang="el">Ανάγνωση</span><span lang="en">Read</span></span>
+        <h3><span lang="el">Ψηφιακή έκδοση</span><span lang="en">Digital edition</span></h3>
+        <p><span lang="el">Ξεφυλλίστε ολόκληρο το βιβλίο online, με περιεχόμενα και σελιδοδείκτες.</span><span lang="en">Leaf through the whole book online, with contents and bookmarks.</span></p>
+        <span class="go"><span lang="el">Άνοιγμα</span><span lang="en">Open</span> →</span>
+      </a>
+      <a class="card" href="https://www.youtube.com/@ioannismavrommatis5253" target="_blank" rel="noopener">
+        <span class="k">YouTube</span>
+        <h3><span lang="el">Το κανάλι του</span><span lang="en">His channel</span></h3>
+        <p><span lang="el">Ομιλίες, παρουσιάσεις και στιγμιότυπα από το Προσκύνημα.</span><span lang="en">Talks, presentations and footage from the Pilgrimage.</span></p>
+        <span class="go">@ioannismavrommatis5253 ↗</span>
+      </a>
+    </div>
   </div>
 </section>
 
+</main>
+
 <footer>
-  <span>© 2025 <span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></span>
-  <span><span lang="el">Φωτογραφίες από το βιβλίο «Άγιος Θεόδωρος Προστάτης των Κυθήρων»</span><span lang="en">Photographs from the book “Agios Theodoros, Protector of Kythera”</span></span>
+  <div class="foot">
+    <div>
+      <div class="name"><span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></div>
+      <p><span lang="el">Εκπαιδευτικός και ερευνητής από τις Πιτσινάδες των Κυθήρων, συγγραφέας του «Άγιος Θεόδωρος Προστάτης των Κυθήρων».</span><span lang="en">Educator and researcher from Pitsinades, Kythera, author of “Agios Theodoros, Protector of Kythera”.</span></p>
+    </div>
+    <div>
+      <h4><span lang="el">Ενότητες</span><span lang="en">Sections</span></h4>
+      <ul>
+        <li><a href="#about"><span lang="el">Βιογραφία</span><span lang="en">Biography</span></a></li>
+        <li><a href="#book"><span lang="el">Το βιβλίο</span><span lang="en">The book</span></a></li>
+        <li><a href="#videos"><span lang="el">Βίντεο</span><span lang="en">Videos</span></a></li>
+        <li><a href="#works"><span lang="el">Δημοσιεύσεις</span><span lang="en">Publications</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span lang="el">Σύνδεσμοι</span><span lang="en">Links</span></h4>
+      <ul>
+        <li><a href="book/"><span lang="el">Ψηφιακή έκδοση</span><span lang="en">Digital edition</span></a></li>
+        <li><a href="https://www.youtube.com/@ioannismavrommatis5253" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Βιβλιοπωλείο Εξάντας</span><span lang="en">Exandas bookshop</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="legal">
+    <span>© <span id="yr">2026</span> <span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></span>
+    <span><span lang="el">Φωτογραφίες από το βιβλίο · Πορτρέτο: στιγμιότυπο TsirigoTV</span><span lang="en">Photographs from the book · Portrait: TsirigoTV still</span></span>
+  </div>
 </footer>
 
 <script>
   const root = document.documentElement;
   const titles = {
-    el: 'Γιάννης Μαυρομμάτης — Ιστορικός ερευνητής',
+    el: 'Γιάννης Μαυρομμάτης — Εκπαιδευτικός, ερευνητής, συγγραφέας',
     en: 'Yiannis Mavrommatis — Educator, researcher, author'
   };
   function setLang(l) {
-    root.dataset.lang = l;
-    root.lang = l;
-    document.title = titles[l];
-    document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.set === l));
+    root.dataset.lang = l; root.lang = l; document.title = titles[l];
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
     try { localStorage.setItem('ym-lang', l); } catch (e) {}
   }
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
-  let saved = null;
-  try { saved = localStorage.getItem('ym-lang'); } catch (e) {}
+  let saved = null; try { saved = localStorage.getItem('ym-lang'); } catch (e) {}
   const q = new URLSearchParams(location.search).get('lang');
   setLang(q === 'en' || q === 'el' ? q : (saved || 'el'));
+  document.getElementById('yr').textContent = new Date().getFullYear();
 
-  const links = document.getElementById('links');
-  document.getElementById('menuBtn').addEventListener('click', () => links.classList.toggle('open'));
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  // mobile menu
+  const links = document.getElementById('links'), menuBtn = document.getElementById('menuBtn');
+  menuBtn.addEventListener('click', () => { const o = links.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); }));
+
+  // nav background + active section
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', scrollY > 40);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const navLinks = [...links.querySelectorAll('a[href^="#"]')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+
+  // reveal on scroll
+  const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => rv.observe(el));
+
+  // YouTube: load the player only when clicked
+  document.querySelectorAll('.player[data-yt]').forEach(btn => btn.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1&rel=0`;
+    f.title = btn.getAttribute('aria-label') || 'YouTube';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    const box = document.createElement('div');
+    box.className = 'player playing';
+    box.appendChild(f);
+    btn.replaceWith(box);
+    f.focus();
+  }, { once: true }));
 </script>
 </body>
 </html>
