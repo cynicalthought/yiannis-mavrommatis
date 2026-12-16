@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14100B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2314100B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23D4A84B'%3EΓΜ%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Γιάννης Μαυρομμάτης","alternateName":["Yiannis Mavrommatis","Ioannis Mavrommatis"],"jobTitle":"Educator and historical researcher","alumniOf":"University of Bristol","homeLocation":"Kythera, Greece","image":"https://cynicalthought.github.io/yiannis-mavrommatis/img/portrait.jpg","sameAs":["https://www.youtube.com/@ioannismavrommatis5253"],"workExample":{"@type":"Book","name":"Άγιος Θεόδωρος Προστάτης των Κυθήρων","isbn":"9796180059489","datePublished":"2025","inLanguage":"el","url":"https://cynicalthought.github.io/yiannis-mavrommatis/book/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Γιάννης Μαυρομμάτης","alternateName":["Yiannis Mavrommatis","Ioannis Mavrommatis"],"jobTitle":"Educator and historical researcher","alumniOf":"University of Bristol","homeLocation":"Kythera, Greece","email":"mailto:yiannimav@hotmail.com","image":"https://cynicalthought.github.io/yiannis-mavrommatis/img/portrait.jpg","sameAs":["https://www.youtube.com/@ioannismavrommatis5253"],"workExample":{"@type":"Book","name":"Άγιος Θεόδωρος Προστάτης των Κυθήρων","isbn":"9796180059489","datePublished":"2025","inLanguage":"el","url":"https://cynicalthought.github.io/yiannis-mavrommatis/book/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Commissioner:wght@300;400;500&display=swap" rel="stylesheet">
@@ -80,7 +80,7 @@
   .btn:hover{background:var(--gold2);border-color:var(--gold2);color:var(--bg)}
   .portrait{position:relative;justify-self:end;width:100%;max-width:400px}
   .portrait::before{content:'';position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--line2)}
-  .portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:62% 0;filter:saturate(.85) contrast(1.02)}
+  .portrait img{position:relative;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:62% 0;filter:saturate(.85) contrast(1.02)}
   .portrait figcaption{position:relative;font-size:.72rem;color:var(--faint);margin-top:10px;letter-spacing:.03em}
   @media(max-width:860px){
     .hero{padding-top:104px}
@@ -185,8 +185,9 @@
   @media(max-width:560px){.event{grid-template-columns:1fr}}
 
   /* contact */
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px}
-  @media(max-width:860px){.cards{grid-template-columns:1fr}}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:8px}
+  @media(max-width:1060px){.cards{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.cards{grid-template-columns:1fr}}
   .card{border:1px solid var(--line2);padding:28px;text-decoration:none;color:var(--text);display:flex;flex-direction:column;gap:.5em;transition:border-color .2s,background .2s}
   .card:hover{border-color:var(--gold);background:rgba(212,168,75,.05)}
   .card .k{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
@@ -257,7 +258,7 @@
     </div>
     <figure class="portrait">
       <img src="img/portrait.jpg" width="720" height="608" alt="Ο Γιάννης Μαυρομμάτης δίπλα στην Τιμία Κάρα του Οσίου Θεοδώρου">
-      <figcaption><span lang="el">Στη Μονή Οσίου Θεοδώρου · Στιγμιότυπο: TsirigoTV</span><span lang="en">At the Monastery of Saint Theodore · Still: TsirigoTV</span></figcaption>
+      <figcaption><span lang="el">Στη Μονή Οσίου Θεοδώρου, 2017 · Λήψη: Βαλέριος Καλοκαιρινός / Photo-Cerigo</span><span lang="en">At the Monastery of Saint Theodore, 2017 · Filmed by Valerio Kalokairinos / Photo-Cerigo</span></figcaption>
     </figure>
   </div>
 </header>
@@ -436,7 +437,7 @@
         </button>
         <div class="meta">
           <h3>Σύντομη ιστορία Οσίου Θεοδώρου Κυθήρων</h3>
-          <p><span lang="el">Ο συγγραφέας αφηγείται την ιστορία του Προσκυνήματος, δίπλα στην Τιμία Κάρα του Αγίου.</span><span lang="en">The author tells the story of the Pilgrimage beside the Saint's holy relic.</span></p>
+          <p><span lang="el">Ο συγγραφέας μιλά για τον Όσιο Θεόδωρο δίπλα στην Τιμία Κάρα του Αγίου · Οκτώβριος 2017 · 5 λεπτά</span><span lang="en">The author on Saint Theodore, beside the Saint's holy relic · October 2017 · 5 min (in Greek)</span></p>
         </div>
       </article>
       <div class="side">
@@ -445,8 +446,8 @@
             <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
           </button>
           <div class="meta">
-            <h3>Ιστορία Οσίου Θεοδώρου Κυθήρων</h3>
-            <p><span lang="el">Ομιλία του Γιάννη Μαυρομμάτη για την ιστορία του Αγίου και του Προσκυνήματος.</span><span lang="en">A talk on the history of the Saint and the Pilgrimage (in Greek).</span></p>
+            <h3><span lang="el">Η ιστορία του Οσίου Θεοδώρου: η ομιλία του 2017</span><span lang="en">The history of Saint Theodore: the 2017 talk</span></h3>
+            <p><span lang="el">Πλήρης ομιλία στο προαύλιο της Μονής, 30 Ιουλίου 2017 · 2 ώρες 34 λεπτά</span><span lang="en">Full talk in the monastery courtyard, 30 July 2017 · 2 h 34 min (in Greek)</span></p>
           </div>
         </article>
         <article class="video">
@@ -455,7 +456,7 @@
           </button>
           <div class="meta">
             <h3><span lang="el">Συμπόσιο Κυθηραϊσμού, Αυστραλία</span><span lang="en">Kytheraismos Symposium, Australia</span></h3>
-            <p><span lang="el">Νοέμβριος 2022</span><span lang="en">November 2022</span></p>
+            <p><span lang="el">Νοέμβριος 2022 · 5 λεπτά</span><span lang="en">November 2022 · 5 min</span></p>
           </div>
         </article>
       </div>
@@ -489,7 +490,7 @@
       <ol>
         <li><span class="yr">2025</span><span><span class="ti"><span lang="el">Παρουσίαση του βιβλίου</span><span lang="en">Book launch</span></span><span class="ve"><span lang="el">Προαύλιο Οσίου Θεοδώρου, Κύθηρα · Κυθηραϊκός Σύνδεσμος Αθηνών</span><span lang="en">Courtyard of Saint Theodore, Kythera · Kytherian Association of Athens</span></span></span><span></span></li>
         <li><span class="yr">2022</span><span><span class="ti"><span lang="el">Συμπόσιο Κυθηραϊσμού</span><span lang="en">Kytheraismos Symposium</span></span><span class="ve"><span lang="el">Αυστραλία, Νοέμβριος 2022</span><span lang="en">Australia, November 2022</span></span></span><a class="ln" href="https://www.youtube.com/watch?v=4CgxCYVaA0k" target="_blank" rel="noopener"><span lang="el">Βίντεο</span><span lang="en">Video</span> ↗</a></li>
-        <li><span class="yr">2017</span><span><span class="ti"><span lang="el">Άγιος Θεόδωρος, Προστάτης των Κυθήρων: η ιστορία του και η επίδρασή του στη ζωή του νησιού</span><span lang="en">Saint Theodoros, Protector of Kythera: his story and influence on Kytherian life</span></span><span class="ve"><span lang="el">Προαύλιο Αγίου Θεοδώρου, 30 Ιουλίου 2017</span><span lang="en">Saint Theodore courtyard, 30 July 2017</span></span></span><a class="ln" href="https://www.kythera-family.net/en/culture/religion/saint-theodoros-protector-of-kythera" target="_blank" rel="noopener"><span lang="el">Περίληψη</span><span lang="en">Report</span> ↗</a></li>
+        <li><span class="yr">2017</span><span><span class="ti"><span lang="el">Άγιος Θεόδωρος, Προστάτης των Κυθήρων: η ιστορία του και η επίδρασή του στη ζωή του νησιού</span><span lang="en">Saint Theodoros, Protector of Kythera: his story and influence on Kytherian life</span></span><span class="ve"><span lang="el">Προαύλιο Αγίου Θεοδώρου, 30 Ιουλίου 2017</span><span lang="en">Saint Theodore courtyard, 30 July 2017</span></span></span><a class="ln" href="https://www.youtube.com/watch?v=Mn7jsQQXkRg" target="_blank" rel="noopener"><span lang="el">Βίντεο</span><span lang="en">Video</span> ↗</a></li>
         <li><span class="yr">2000</span><span><span class="ti"><span lang="el">Οι Κυθήριοι της Αμερικής</span><span lang="en">Kytherians in America</span></span><span class="ve"><span lang="el">Διεθνές Συνέδριο Δήμου Κυθήρων · με τον καθ. Θεόδωρο Σουγιάννη (University of Illinois)</span><span lang="en">International Conference of the Municipality of Kythera · with Prof. Theodore Sougiannis (University of Illinois)</span></span></span><span></span></li>
       </ol>
 
@@ -519,6 +520,12 @@
       <h2><span lang="el">Το βιβλίο, οι ομιλίες, η έρευνα</span><span lang="en">The book, talks and research</span></h2>
     </div>
     <div class="cards reveal">
+      <a class="card" href="mailto:yiannimav@hotmail.com">
+        <span class="k">Email</span>
+        <h3><span lang="el">Γράψτε στον συγγραφέα</span><span lang="en">Write to the author</span></h3>
+        <p><span lang="el">Για το βιβλίο, παρουσιάσεις, ομιλίες ή υλικό για την ιστορία των Κυθήρων.</span><span lang="en">About the book, presentations, talks or material on the history of Kythera.</span></p>
+        <span class="go">yiannimav@hotmail.com</span>
+      </a>
       <a class="card" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener">
         <span class="k"><span lang="el">Αγορά</span><span lang="en">Buy</span></span>
         <h3><span lang="el">Βιβλιοπωλείο Εξάντας</span><span lang="en">Exandas bookshop</span></h3>
@@ -561,6 +568,7 @@
     <div>
       <h4><span lang="el">Σύνδεσμοι</span><span lang="en">Links</span></h4>
       <ul>
+        <li><a href="mailto:yiannimav@hotmail.com">yiannimav@hotmail.com</a></li>
         <li><a href="book/"><span lang="el">Ψηφιακή έκδοση</span><span lang="en">Digital edition</span></a></li>
         <li><a href="https://www.youtube.com/@ioannismavrommatis5253" target="_blank" rel="noopener">YouTube</a></li>
         <li><a href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Βιβλιοπωλείο Εξάντας</span><span lang="en">Exandas bookshop</span></a></li>
@@ -569,7 +577,7 @@
   </div>
   <div class="legal">
     <span>© <span id="yr">2026</span> <span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></span>
-    <span><span lang="el">Φωτογραφίες από το βιβλίο · Πορτρέτο: στιγμιότυπο TsirigoTV</span><span lang="en">Photographs from the book · Portrait: TsirigoTV still</span></span>
+    <span><span lang="el">Φωτογραφίες από το βιβλίο · Πορτρέτο: στιγμιότυπο βίντεο του Β. Καλοκαιρινού (Photo-Cerigo)</span><span lang="en">Photographs from the book · Portrait: video still by V. Kalokairinos (Photo-Cerigo)</span></span>
   </div>
 </footer>
 
