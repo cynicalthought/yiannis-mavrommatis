@@ -23,7 +23,7 @@
             content: '';
             position: fixed;
             inset: 0;
-            background: radial-gradient(ellipse at 50% 45%, transparent 20%, rgba(5,3,1,0.55) 70%, rgba(0,0,0,0.8) 100%);
+            background: radial-gradient(ellipse at 50% 45%, rgba(12,9,6,0.55) 20%, rgba(6,4,2,0.82) 70%, rgba(0,0,0,0.92) 100%);
             pointer-events: none;
             z-index: 0;
         }
@@ -189,6 +189,16 @@
 
         .page-frame.fading img { opacity: 0; }
         .page-frame img:not([src]) { visibility: hidden; }
+        .home-btn {
+            display: inline-flex; align-items: center; gap: 7px;
+            height: 34px; padding: 0 12px; margin-right: 6px;
+            border: 1px solid rgba(212,168,75,0.55); border-radius: 4px;
+            background: rgba(0,0,0,0.45); color: #f0e6d0; text-decoration: none;
+            font: 500 0.78rem 'Jost', system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+            backdrop-filter: blur(4px); transition: all 0.2s; white-space: nowrap;
+        }
+        .home-btn:hover, .home-btn:focus-visible { background: #d4a84b; color: #1a1008; border-color: #d4a84b; }
+        @media (max-width: 520px) { .home-btn { height: 30px; padding: 0 9px; } .home-txt { display: none; } }
         @media (max-width: 520px) { .header-title .eyebrow { display: none; } }
 
         /* Zoom wrapper */
@@ -504,7 +514,7 @@
 <body>
     <header>
         <div class="header-actions">
-            <a class="icon-btn" href="../" title="Γιάννης Μαυρομμάτης — Αρχική" style="text-decoration:none">⌂</a>
+            <a class="home-btn" href="../" title="Επιστροφή στην αρχική σελίδα του Γιάννη Μαυρομμάτη" aria-label="Αρχική σελίδα"><span aria-hidden="true">←</span><span class="home-txt">Αρχική</span></a>
             <button class="icon-btn" id="tocBtn" title="Πίνακας περιεχομένων" onclick="togglePanel('toc')">☰</button>
             <button class="icon-btn" id="bookmarkBtn" title="Σελιδοδείκτες" onclick="togglePanel('bookmarks')">🔖</button>
         </div>
@@ -668,26 +678,36 @@
             9:'Πρόλογος Ελένης Χάρου', 10:'Πρόλογος Συγγραφέα'
         };
 
-        /* Table of contents entries (index into pages, 1-based) */
+        /* Table of contents: front matter by position, chapters by printed page number */
         const toc = [
             { page: 1,  title: 'Εξώφυλλο' },
-            { page: 2,  title: 'Εκδότες / Copyright' },
+            { page: 2,  title: 'Στοιχεία έκδοσης' },
             { page: 3,  title: 'Αφιέρωση' },
             { page: 4,  title: 'Περιεχόμενα' },
-            { page: 5,  title: 'Πρόλογος Μητροπολίτη Κυθήρων' },
-            { page: 8,  title: 'Πρόλογος Προέδρου Κυθηραϊκού Συνδέσμου' },
-            { page: 9,  title: 'Πρόλογος Ελένης Χάρου' },
-            { page: 10, title: 'Πρόλογος Συγγραφέα' },
-            { page: 11, title: 'Κεφάλαιο — σελ. 05' },
-            { page: 20, title: 'σελ. 14' },
-            { page: 30, title: 'σελ. 24' },
-            { page: 40, title: 'σελ. 34' },
-            { page: 50, title: 'σελ. 44' },
-            { page: 60, title: 'σελ. 54' },
-            { page: 100, title: 'σελ. 94' },
-            { page: 150, title: 'σελ. 144' },
-            { page: 206, title: 'Τελευταία σελίδα (200)' }
+            { page: 5,  title: 'Πρόλογοι επιτίμων' },
+            { page: 10, title: 'Πρόλογος συγγραφέα' },
+            { book: 7,   title: 'Εισαγωγή' },
+            { book: 11,  title: 'Βίος του Οσίου Θεοδώρου' },
+            { book: 24,  title: 'Το Χρονικό του Χειλά' },
+            { book: 33,  title: 'Ο Ναός του Αγίου Θεοδώρου' },
+            { book: 55,  title: 'Επισκοπή στον Άγιο Θεόδωρο' },
+            { book: 70,  title: 'Το Σχολείο' },
+            { book: 86,  title: 'Εκκλησιαστικό Μουσείο Αγίου Θεοδώρου' },
+            { book: 92,  title: 'Μονή Οσίου Θεοδώρου' },
+            { book: 102, title: 'Ακολουθίες και εκδόσεις' },
+            { book: 107, title: 'Το Προσκύνημα ως πολιτικό πεδίο' },
+            { book: 120, title: 'Πανηγύρια και άλλες εκδηλώσεις' },
+            { book: 129, title: 'Απόδημοι Κυθήριοι' },
+            { book: 135, title: 'Φυτώρια δασικών δενδρυλλίων' },
+            { book: 142, title: 'Ασκληπιείο – νέο νοσοκομείο' },
+            { book: 147, title: 'Αειφόρος ανάπτυξη' },
+            { book: 150, title: 'Επίλογος' },
+            { book: 154, title: 'Παραρτήματα' },
+            { book: 178, title: 'Βιβλιογραφία' },
+            { book: 188, title: 'Abstract (English)' },
+            { book: 190, title: 'Ευρετήριο ονομάτων – εννοιών' }
         ];
+
 
         /* Images: web-sized AVIF (JPEG fallback) for reading, full-resolution originals only when zoomed in */
         let imgExt = 'jpg';
@@ -734,7 +754,7 @@
                 loadImage(src).then(() => { if (token === renderToken) el.src = src; });
             });
         }
-        function label(n) { return labels[n] || pages[n - 1]; }
+        function label(n) { return labels[n] || ('σελ. ' + pages[n - 1]); }
 
         /** Numeric "book" page for Μετάβαση (matches filename: 5→05, 200→200). null for front-matter. */
         function adjustedPage(n) {
@@ -840,6 +860,7 @@
 
 
             saveState();
+            writeHash(displayIdx);
         }
 
         /* Preload the next spread first, then the previous one, at low priority */
@@ -953,12 +974,25 @@
         /* TOC */
         function buildTOC() {
             const body = document.getElementById('tocBody');
+            toc.forEach(item => { if (item.book) item.page = indexFromAdjusted(item.book) || 1; });
             body.innerHTML = toc.map(item =>
                 `<button class="toc-item" data-page="${item.page}" onclick="goToPage(${item.page})">
-                    <span class="toc-num">${label(item.page)}</span>${item.title}
+                    <span class="toc-num">${item.book ? item.book : '·'}</span>${item.title}
                 </button>`
             ).join('');
         }
+
+        /* Shareable links: book/#p=33 opens printed page 33 */
+        function pageFromHash() {
+            const m = location.hash.match(/^#p=(\d+)$/);
+            return m ? indexFromAdjusted(parseInt(m[1], 10)) : null;
+        }
+        function writeHash(idx) {
+            const adj = adjustedPage(idx);
+            const url = adj !== null ? `#p=${adj}` : location.pathname + location.search;
+            if (location.hash !== (adj !== null ? `#p=${adj}` : '')) history.replaceState(null, '', url);
+        }
+        window.addEventListener('hashchange', () => { const i = pageFromHash(); if (i) goToPage(i); });
 
         /* Bookmarks */
         function getBookmarks() {
@@ -1079,6 +1113,8 @@
         /* Init */
         buildTOC();
         loadState();
+        const linked = pageFromHash();
+        if (linked) currentPage = linked;
         avifReady.then(updatePage);
     </script>
 </body>
