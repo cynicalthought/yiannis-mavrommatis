@@ -142,6 +142,12 @@
   .toc a span{color:var(--gold);font-variant-numeric:tabular-nums}
   @media(max-width:640px){.toc{columns:1}}
 
+  .cover-img{position:sticky;top:110px;display:block;max-width:330px;transition:transform .3s}
+  .cover-img img{width:100%;height:auto;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(212,168,75,.3)}
+  .cover-img:hover{transform:translateY(-4px)}
+  .cover-note{font-size:.72rem;color:var(--faint);margin-top:14px;max-width:330px}
+  @media(max-width:860px){.cover-img{position:relative;top:0;max-width:240px}}
+
   /* timeline */
   .timeline{list-style:none;position:relative}
   .timeline::before{content:'';position:absolute;left:5.6em;top:.6em;bottom:.6em;width:1px;background:var(--line2)}
@@ -150,7 +156,7 @@
   .timeline .yr{font-family:var(--serif);font-size:1.25rem;color:var(--gold);text-align:right}
 
   /* videos */
-  .videos{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+  .videos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
   .videos .side{display:grid;gap:24px}
   @media(max-width:860px){.videos{grid-template-columns:1fr}}
   .video{background:var(--panel);border:1px solid var(--line)}
@@ -323,15 +329,10 @@
     </div>
     <div class="book-grid">
       <div class="reveal">
-        <a class="cover" href="book/" aria-label="Άνοιγμα της ψηφιακής έκδοσης">
-          <div class="a">Γιάννης Μαυρομμάτης</div>
-          <div>
-            <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M11 1h4v7h7v4h-7v13h-4V12H4V8h7z" fill="#D4A84B"/></svg>
-            <div class="t">Άγιος Θεόδωρος<br>Προστάτης<br>των Κυθήρων</div>
-          </div>
-          <div class="s">Η ιστορία και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού</div>
-          <div class="y">ΑΘΗΝΑ 2025</div>
+        <a class="cover-img" href="book/" aria-label="Άνοιγμα της ψηφιακής έκδοσης">
+          <img src="img/cover.jpg" width="606" height="869" alt="Εξώφυλλο: Άγιος Θεόδωρος Προστάτης των Κυθήρων, Γιάννης Μαυρομμάτης, Αθήνα 2025">
         </a>
+        <p class="cover-note"><span lang="el">Εικόνα εξωφύλλου: παραχώρηση εκδόσεων Απέργη</span><span lang="en">Cover image courtesy of Aperges editions</span></p>
       </div>
       <div class="reveal">
         <p class="subtitle"><span lang="el">Η ιστορία και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού</span><span lang="en">The timeless contribution of the Pilgrimage to the development of the island</span></p>
@@ -446,7 +447,6 @@
           <p><span lang="el">Ο συγγραφέας μιλά για τον Όσιο Θεόδωρο δίπλα στην Τιμία Κάρα του Αγίου · Οκτώβριος 2017 · 5 λεπτά</span><span lang="en">The author on Saint Theodore, beside the Saint's holy relic · October 2017 · 5 min (in Greek)</span></p>
         </div>
       </article>
-      <div class="side">
         <article class="video">
           <button class="player" data-yt="Mn7jsQQXkRg" style="background-image:url('img/yt-Mn7jsQQXkRg.jpg')" aria-label="Αναπαραγωγή: Ιστορία Οσίου Θεοδώρου Κυθήρων">
             <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
@@ -465,7 +465,15 @@
             <p><span lang="el">Νοέμβριος 2022 · 5 λεπτά</span><span lang="en">November 2022 · 5 min</span></p>
           </div>
         </article>
-      </div>
+        <article class="video">
+          <button class="player" data-yt="lbtSe2nij5g" style="background-image:url('img/yt-lbtSe2nij5g.jpg')" aria-label="Play: Interview with Dr Yiannis Mavrommatis, 2001">
+            <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
+          </button>
+          <div class="meta">
+            <h3><span lang="el">Συνέντευξη, Καλιφόρνια 2001</span><span lang="en">Interview, California 2001</span></h3>
+            <p><span lang="el">Ως Συντονιστής Ελληνικής Εκπαίδευσης στο Σαν Φρανσίσκο · Greek TV California · 15 λεπτά</span><span lang="en">As Coordinator of Greek Education in San Francisco · Greek TV California · 15 min</span></p>
+          </div>
+        </article>
     </div>
     <p style="margin-top:28px"><a class="btn" href="https://www.youtube.com/@ioannismavrommatis5253" target="_blank" rel="noopener"><span lang="el">Όλα τα βίντεο στο YouTube</span><span lang="en">All videos on YouTube</span> <span aria-hidden="true">↗</span></a></p>
   </div>
@@ -492,11 +500,12 @@
         <li><span class="yr">2011</span><span><span class="ti"><span lang="el">Ναός Σωτήρος Αρονιαδίκων: 100 χρόνια</span><span lang="en">Sotiras Church, Aroniadika: 100-year anniversary</span></span><span class="ve">kythera-family.net</span></span><a class="ln" href="https://kythera-family.net/en/culture/current-affairs/sotiras-church-aroniadika-100-year-anniversary" target="_blank" rel="noopener"><span lang="el">Άρθρο</span><span lang="en">Article</span> ↗</a></li>
       </ol>
 
-      <h3><span lang="el">Ομιλίες</span><span lang="en">Talks</span></h3>
+      <h3><span lang="el">Ομιλίες &amp; συνεντεύξεις</span><span lang="en">Talks &amp; interviews</span></h3>
       <ol>
         <li><span class="yr">2025</span><span><span class="ti"><span lang="el">Παρουσίαση του βιβλίου</span><span lang="en">Book launch</span></span><span class="ve"><span lang="el">Προαύλιο Οσίου Θεοδώρου, Κύθηρα · Κυθηραϊκός Σύνδεσμος Αθηνών</span><span lang="en">Courtyard of Saint Theodore, Kythera · Kytherian Association of Athens</span></span></span><span></span></li>
         <li><span class="yr">2022</span><span><span class="ti"><span lang="el">Συμπόσιο Κυθηραϊσμού</span><span lang="en">Kytheraismos Symposium</span></span><span class="ve"><span lang="el">Αυστραλία, Νοέμβριος 2022</span><span lang="en">Australia, November 2022</span></span></span><a class="ln" href="https://www.youtube.com/watch?v=4CgxCYVaA0k" target="_blank" rel="noopener"><span lang="el">Βίντεο</span><span lang="en">Video</span> ↗</a></li>
         <li><span class="yr">2017</span><span><span class="ti"><span lang="el">Άγιος Θεόδωρος, Προστάτης των Κυθήρων: η ιστορία του και η επίδρασή του στη ζωή του νησιού</span><span lang="en">Saint Theodoros, Protector of Kythera: his story and influence on Kytherian life</span></span><span class="ve"><span lang="el">Προαύλιο Αγίου Θεοδώρου, 30 Ιουλίου 2017</span><span lang="en">Saint Theodore courtyard, 30 July 2017</span></span></span><a class="ln" href="https://www.youtube.com/watch?v=Mn7jsQQXkRg" target="_blank" rel="noopener"><span lang="el">Βίντεο</span><span lang="en">Video</span> ↗</a></li>
+        <li><span class="yr">2001</span><span><span class="ti"><span lang="el">Συνέντευξη για την ελληνική εκπαίδευση στην Αμερική</span><span lang="en">Interview on Greek education in America</span></span><span class="ve">Greek TV California</span></span><a class="ln" href="https://www.youtube.com/watch?v=lbtSe2nij5g" target="_blank" rel="noopener"><span lang="el">Βίντεο</span><span lang="en">Video</span> ↗</a></li>
         <li><span class="yr">2000</span><span><span class="ti"><span lang="el">Οι Κυθήριοι της Αμερικής</span><span lang="en">Kytherians in America</span></span><span class="ve"><span lang="el">Διεθνές Συνέδριο Δήμου Κυθήρων · με τον καθ. Θεόδωρο Σουγιάννη (University of Illinois)</span><span lang="en">International Conference of the Municipality of Kythera · with Prof. Theodore Sougiannis (University of Illinois)</span></span></span><span></span></li>
       </ol>
 
