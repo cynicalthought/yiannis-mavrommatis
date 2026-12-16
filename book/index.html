@@ -190,7 +190,7 @@
         }
 
         /* The cover and inside cover have no scan margins to trim */
-        .page-frame img[src$="cover.jpg"], .page-frame img[src^="data:"] {
+        .page-frame img[src*="cover.jpg"], .page-frame img[src^="data:"] {
             width: 100%; height: 100%; left: 0; top: 0; object-fit: cover;
         }
         .page-frame.fading img { opacity: 0; }
@@ -730,7 +730,7 @@
         const BLANK_PAGE = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1386" height="1900"><rect width="100%" height="100%" fill="#6B1F27"/></svg>');
         function fname(n, full) {
             const name = pages[n - 1];
-            if (name === 'cover') return '../img/cover.jpg';
+            if (name === 'cover') return '../img/cover.jpg?v=2';
             if (name === 'inside') return BLANK_PAGE;
             return full ? `Pages/${name}.jpg` : `Pages/web/${name}.${imgExt}`;
         }
