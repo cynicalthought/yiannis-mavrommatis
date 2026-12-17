@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <title>Άγιος Θεόδωρος Προστάτης των Κυθήρων — Γιάννης Μαυρομμάτης</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -515,9 +516,40 @@
             .page-frame { --page-h: min(88vh, calc(100vh - 110px)); }
             .icon-btn { width: 30px; height: 30px; font-size: 0.85rem; }
         }
+        /* password screen: the reader starts only after the right password */
+        .gate{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:24px;
+              background:radial-gradient(ellipse at center,#5a1a21 0%,#2b0d11 70%);color:#f3e7d3}
+        .gate[hidden]{display:none}
+        .gate-card{width:min(100%,380px);text-align:center}
+        .gate-card img{width:150px;height:auto;box-shadow:0 18px 40px rgba(0,0,0,.45);margin-bottom:22px}
+        .gate-card h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.6rem;line-height:1.2;margin:0 0 6px}
+        .gate-card p{font-family:'Jost',system-ui,sans-serif;font-size:.9rem;opacity:.8;margin:0 0 18px}
+        .gate-form{display:flex;gap:8px}
+        .gate-form input{flex:1;min-width:0;font:inherit;font-family:'Jost',system-ui,sans-serif;font-size:1rem;padding:11px 14px;border-radius:6px;
+              border:1px solid rgba(243,231,211,.35);background:rgba(0,0,0,.25);color:#fff}
+        .gate-form input:focus{outline:2px solid #c9a25a;outline-offset:1px}
+        .gate-form button{font-family:'Jost',system-ui,sans-serif;font-size:.95rem;padding:11px 18px;border-radius:6px;border:0;cursor:pointer;
+              background:#c9a25a;color:#2b0d11;font-weight:500}
+        .gate-err{min-height:1.4em;margin-top:10px;font-family:'Jost',system-ui,sans-serif;font-size:.88rem;color:#ffb4a8}
+        .gate-back{display:inline-block;margin-top:14px;font-family:'Jost',system-ui,sans-serif;font-size:.85rem;color:#f3e7d3;opacity:.75}
+        .gate-shake{animation:gshake .35s}
+        @keyframes gshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
     </style>
 </head>
 <body>
+    <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+        <div class="gate-card">
+            <img src="../img/cover.jpg?v=2" alt="" width="150" height="215">
+            <h2 id="gateTitle">Άγιος Θεόδωρος Προστάτης των Κυθήρων</h2>
+            <p>Η ψηφιακή έκδοση απαιτεί κωδικό πρόσβασης.<br><span lang="en">The digital edition requires a password.</span></p>
+            <form class="gate-form" id="gateForm" autocomplete="off">
+                <input type="password" id="gatePw" placeholder="Κωδικός · Password" aria-label="Κωδικός πρόσβασης" autofocus>
+                <button type="submit">Είσοδος</button>
+            </form>
+            <div class="gate-err" id="gateErr" role="alert"></div>
+            <a class="gate-back" href="../">← Επιστροφή στην αρχική</a>
+        </div>
+    </div>
     <header>
         <div class="header-actions">
             <a class="home-btn" href="../" title="Επιστροφή στην αρχική σελίδα του Γιάννη Μαυρομμάτη" aria-label="Αρχική σελίδα"><span aria-hidden="true">←</span><span class="home-txt">Αρχική</span></a>
@@ -808,6 +840,7 @@
         }
 
         function updatePage() {
+            if (!readerStarted) return;   // nothing loads behind the password screen
             updateMode();
             currentPage = normalizeSpread(currentPage);
 
@@ -1134,12 +1167,41 @@
             if (was !== dual) updatePage();
         });
 
-        /* Init */
-        buildTOC();
-        loadState();
-        const linked = pageFromHash();
-        if (linked) currentPage = linked;
-        avifReady.then(updatePage);
+        /* Init: runs only after the password screen is passed */
+        var readerStarted = false;
+        function startReader() {
+            readerStarted = true;
+            buildTOC();
+            loadState();
+            const linked = pageFromHash();
+            if (linked) currentPage = linked;
+            avifReady.then(updatePage);
+        }
+
+        /* Password screen. Only a SHA-256 hash of the password is stored here. */
+        (function () {
+            const HASH = '73dff70e25ad51ca765a584eef93a1cd909527e2ef4860e0b12f0a7e7ae1979a';
+            const KEY = 'agios-theodoros-unlocked';
+            const gate = document.getElementById('gate');
+            const sha = async t => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))]
+                .map(b => b.toString(16).padStart(2, '0')).join('');
+            const open = () => { gate.hidden = true; startReader(); };
+            if (localStorage.getItem(KEY) === HASH) { open(); return; }
+            document.getElementById('gatePw').focus();
+            document.getElementById('gateForm').addEventListener('submit', async e => {
+                e.preventDefault();
+                const input = document.getElementById('gatePw'), err = document.getElementById('gateErr');
+                if (await sha(input.value.trim().toLowerCase()) === HASH) {
+                    localStorage.setItem(KEY, HASH);
+                    open();
+                } else {
+                    err.textContent = 'Λάθος κωδικός. Δοκιμάστε ξανά. · Wrong password.';
+                    input.value = '';
+                    const card = gate.firstElementChild; card.classList.remove('gate-shake'); void card.offsetWidth; card.classList.add('gate-shake');
+                    input.focus();
+                }
+            });
+        })();
     </script>
 </body>
 </html>
