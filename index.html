@@ -73,9 +73,6 @@
   .kicker::before{content:'';width:36px;height:1px;background:var(--brass)}
   h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,7.2vw,5.6rem);line-height:1;letter-spacing:-.01em;margin:.32em 0 .38em}
   .lede{font-family:var(--serif);font-size:clamp(1.2rem,1.9vw,1.45rem);line-height:1.5;color:var(--muted);max-width:30em}
-  .creds{list-style:none;margin-top:2.2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;max-width:640px}
-  .creds li{border-top:2px solid var(--brass);padding-top:10px;font-size:.86rem;line-height:1.5;color:var(--muted)}
-  .creds b{display:block;font-weight:500;color:var(--text);font-size:.92rem}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2.4rem}
   @media(max-width:560px){.cta .btn{flex:1 1 100%;justify-content:center}}
   .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-radius:1px;transition:background .2s,color .2s}
@@ -92,7 +89,6 @@
     .portrait{justify-self:start;max-width:210px;order:-1;margin-left:14px}
     .portrait img{aspect-ratio:1/1}
     .portrait .frame::before{display:none}
-    .creds{grid-template-columns:1fr}
   }
 
   /* ── Sections ── */
@@ -148,6 +144,7 @@
   @media(max-width:860px){.book-grid{grid-template-columns:1fr}}
   .book-grid>*,.two>*,.hero-in>*{min-width:0}
   .book-meta .eyebrow{margin:2.2em 0 .4em}
+  .lock-note{font-size:.86rem;color:var(--muted);margin-top:1em}
   .subtitle{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.45;color:var(--muted);margin:-.2em 0 1.2em}
   .toc{columns:2;column-gap:2.4em;list-style:none;margin-top:1em}
   .toc li{break-inside:avoid}
@@ -272,14 +269,8 @@
         <span lang="el">Από τις Πιτσινάδες των Κυθήρων. Μια ζωή στην εκπαίδευση, στην Ελλάδα, τη Βρετανία και την Αμερική, και χρόνια έρευνας στην ιστορία του Προσκυνήματος του Αγίου Θεοδώρου.</span>
         <span lang="en">From Pitsinades, Kythera. A life in education across Greece, Britain and the United States, and years of research into the history of the Pilgrimage of Saint Theodore.</span>
       </p>
-      <ul class="creds">
-        <li><b><span lang="el">Διδάκτωρ Εκπαίδευσης, 1995</span><span lang="en">PhD in Education, 1995</span></b><span lang="el">Πανεπιστήμιο του Bristol</span><span lang="en">University of Bristol</span></li>
-        <li><b><span lang="el">Πάρεδρος, Τμήμα Επιμόρφωσης &amp; Αξιολόγησης</span><span lang="en">Advisor, Training &amp; Evaluation</span></b><span lang="el">Παιδαγωγικό Ινστιτούτο</span><span lang="en">Pedagogical Institute of Greece</span></li>
-        <li><b><span lang="el">Συντονιστής Εκπαίδευσης, 1998–2002</span><span lang="en">Education Coordinator, 1998–2002</span></b><span lang="el">Γενικό Προξενείο, Σαν Φρανσίσκο</span><span lang="en">Greek Consulate General, San Francisco</span></li>
-        <li><b><span lang="el">Συγγραφέας</span><span lang="en">Author</span></b><span lang="el">«Άγιος Θεόδωρος Προστάτης των Κυθήρων», 2025</span><span lang="en">“Agios Theodoros, Protector of Kythera”, 2025</span></li>
-      </ul>
       <div class="cta">
-        <a class="btn solid" href="book/"><span lang="el">Διαβάστε το βιβλίο</span><span lang="en">Read the book</span> <span aria-hidden="true">→</span></a>
+        <a class="btn solid" href="#book"><span lang="el">Το βιβλίο</span><span lang="en">The book</span> <span aria-hidden="true">→</span></a>
         <a class="btn" href="#about"><span lang="el">Βιογραφία</span><span lang="en">Biography</span></a>
       </div>
     </div>
@@ -378,6 +369,7 @@
           <a class="btn" href="book/#p=188"><span lang="el">Περίληψη στα αγγλικά</span><span lang="en">English abstract</span></a>
           <a class="btn" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Αγορά · Εξάντας</span><span lang="en">Buy · Exandas</span></a>
         </div>
+        <p class="lock-note"><span lang="el">Η ψηφιακή έκδοση και η αγγλική περίληψη ανοίγουν με κωδικό πρόσβασης. Για να τον λάβετε, <a href="mailto:yiannimav@hotmail.com">γράψτε στον συγγραφέα</a>.</span><span lang="en">The digital edition and the English abstract open with a password. To request one, <a href="mailto:yiannimav@hotmail.com">write to the author</a>.</span></p>
         <div class="rule"></div>
         <div class="book-meta">
           <ul class="facts">
@@ -576,7 +568,7 @@
       <a class="card" href="book/">
         <span class="k"><span lang="el">Ανάγνωση</span><span lang="en">Read</span></span>
         <h3><span lang="el">Ψηφιακή έκδοση</span><span lang="en">Digital edition</span></h3>
-        <p><span lang="el">Ξεφυλλίστε ολόκληρο το βιβλίο online, με περιεχόμενα και σελιδοδείκτες.</span><span lang="en">Leaf through the whole book online, with contents and bookmarks.</span></p>
+        <p><span lang="el">Το βιβλίο online, με περιεχόμενα και σελιδοδείκτες. Ανοίγει με κωδικό πρόσβασης, που δίνει ο συγγραφέας.</span><span lang="en">The book online, with contents and bookmarks. It opens with a password, available from the author.</span></p>
         <span class="go"><span lang="el">Άνοιγμα</span><span lang="en">Open</span> →</span>
       </a>
       <a class="card" href="https://www.youtube.com/@ioannismavrommatis5253" target="_blank" rel="noopener">
