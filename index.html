@@ -91,27 +91,6 @@
     .portrait .frame::before{display:none}
   }
 
-  /* book-led hero */
-  .hero.lead h1{font-size:clamp(2.5rem,5.2vw,4.3rem);line-height:1.06}
-  .hero.lead .hero-in{grid-template-columns:1.05fr .95fr;gap:clamp(40px,8vw,120px)}
-  .byline{display:flex;align-items:center;gap:14px;margin-top:1.8rem;text-decoration:none;color:var(--muted);font-size:.84rem;letter-spacing:.04em}
-  .byline img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:1px solid var(--brass)}
-  .byline b{display:block;font-family:var(--serif);font-weight:500;font-size:1.25rem;letter-spacing:0;color:var(--text)}
-  .lead-vis{position:relative;margin-bottom:56px}
-  .lead-vis .place{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:58% 50%;box-shadow:0 24px 50px rgba(40,25,10,.2)}
-  .lead-cover{position:absolute;left:-72px;bottom:-34px;width:46%;transition:transform .3s}
-  .lead-cover:hover{transform:translateY(-4px)}
-  .lead-cover img{width:100%;box-shadow:0 28px 55px rgba(30,15,5,.45),0 2px 6px rgba(30,15,5,.25)}
-  .lead-vis figcaption{position:absolute;right:0;top:100%;width:50%;text-align:right;font-size:.72rem}
-  .about-portrait{max-width:220px;margin-bottom:2em}
-  .about-portrait img{aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;box-shadow:0 14px 30px rgba(40,25,10,.18)}
-  @media(max-width:860px){
-    .hero.lead .hero-in{grid-template-columns:1fr}
-    .lead-vis{margin:8px 0 48px}
-    .lead-vis .place{aspect-ratio:4/3}
-    .lead-cover{left:16px;bottom:-40px;width:36%}
-  }
-
   /* ── Sections ── */
   section{padding:clamp(72px,11vw,136px) var(--pad);border-top:1px solid var(--line)}
   section.alt{background:var(--bg2)}
@@ -281,30 +260,23 @@
 </nav>
 
 <!-- ══ HERO ══ -->
-<header class="hero lead" id="top">
+<header class="hero" id="top">
   <div class="hero-in">
     <div>
-      <div class="kicker"><span lang="el">Το βιβλίο · 2025</span><span lang="en">The book · 2025</span></div>
-      <h1>Άγιος Θεόδωρος<br>Προστάτης των Κυθήρων</h1>
+      <div class="kicker"><span lang="el">Εκπαιδευτικός · Ερευνητής · Συγγραφέας</span><span lang="en">Educator · Researcher · Author</span></div>
+      <h1><span lang="el">Γιάννης<br>Μαυρομμάτης</span><span lang="en">Yiannis<br>Mavrommatis</span></h1>
       <p class="lede">
-        <span lang="el">Η ιστορία του Προσκυνήματος και η διαχρονική συμβολή του μοναστηριού στην εξέλιξη του νησιού, από τον 10ο αιώνα ως σήμερα.</span>
-        <span lang="en">The history of the Pilgrimage and the monastery's lasting contribution to the island, from the 10th century to today. In Greek, with an English abstract.</span>
+        <span lang="el">Από τις Πιτσινάδες των Κυθήρων. Μια ζωή στην εκπαίδευση, στην Ελλάδα, τη Βρετανία και την Αμερική, και χρόνια έρευνας στην ιστορία του Προσκυνήματος του Αγίου Θεοδώρου.</span>
+        <span lang="en">From Pitsinades, Kythera. A life in education across Greece, Britain and the United States, and years of research into the history of the Pilgrimage of Saint Theodore.</span>
       </p>
-      <a class="byline" href="#about">
-        <img src="img/portrait.jpg?v=5" width="1080" height="1350" alt="">
-        <span><b><span lang="el">Γιάννης Μαυρομμάτης</span><span lang="en">Yiannis Mavrommatis</span></b>
-        <span lang="el">Εκπαιδευτικός · Ερευνητής · Συγγραφέας</span><span lang="en">Educator · Researcher · Author</span></span>
-      </a>
       <div class="cta">
         <a class="btn solid" href="#book"><span lang="el">Το βιβλίο</span><span lang="en">The book</span> <span aria-hidden="true">→</span></a>
-        <a class="btn" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Αγορά · Εξάντας</span><span lang="en">Buy · Exandas</span></a>
-        <a class="btn" href="#about"><span lang="el">Ο συγγραφέας</span><span lang="en">The author</span></a>
+        <a class="btn" href="#about"><span lang="el">Βιογραφία</span><span lang="en">Biography</span></a>
       </div>
     </div>
-    <figure class="lead-vis">
-      <img class="place" src="img/festival-2024.jpg" width="1400" height="905" alt="Πανηγύρι του Αγίου Θεοδώρου Κυθήρων, 2024">
-      <a class="lead-cover" href="#book"><img src="img/cover.jpg?v=2" width="1212" height="1738" alt="Εξώφυλλο του βιβλίου"></a>
-      <figcaption><span lang="el">Πανηγύρι του Αγίου Θεοδώρου, Κύθηρα, 2024</span><span lang="en">Festival of Saint Theodore, Kythera, 2024</span></figcaption>
+    <figure class="portrait">
+      <span class="frame"><img src="img/portrait.jpg?v=5" width="1080" height="1350" alt="Πορτρέτο του Γιάννη Μαυρομμάτη"></span>
+      <figcaption><span lang="el">Στη Μονή Οσίου Θεοδώρου, 2017 · Λήψη: Βαλέριος Καλοκαιρινός / Photo-Cerigo</span><span lang="en">At the Monastery of Saint Theodore, 2017 · Filmed by Valerio Kalokairinos / Photo-Cerigo</span></figcaption>
     </figure>
   </div>
 </header>
@@ -342,10 +314,6 @@
         </blockquote>
       </div>
       <div class="reveal">
-        <figure class="about-portrait">
-      <img src="img/portrait.jpg?v=5" width="1080" height="1350" alt="Πορτρέτο του Γιάννη Μαυρομμάτη">
-      <figcaption><span lang="el">Στη Μονή Οσίου Θεοδώρου, 2017 · Λήψη: Βαλέριος Καλοκαιρινός / Photo-Cerigo</span><span lang="en">At the Monastery of Saint Theodore, 2017 · Filmed by Valerio Kalokairinos / Photo-Cerigo</span></figcaption>
-    </figure>
         <ol class="career">
           <li><span class="yr"><span lang="el">Κύθηρα</span><span lang="en">Kythera</span></span><span><b><span lang="el">Πιτσινάδες · Αρονιάδικα · Χώρα</span><span lang="en">Pitsinades · Aroniadika · Chora</span></b><span class="d"><span lang="el">Παιδικά και σχολικά χρόνια</span><span lang="en">Childhood and school years</span></span></span></li>
           <li><span class="yr"><span lang="el">Αθήνα</span><span lang="en">Athens</span></span><span><b><span lang="el">Δάσκαλος στην Αττική</span><span lang="en">Teacher in Attica</span></b><span class="d"><span lang="el">Λαμία, Πάντειο, Μαράσλειο Διδασκαλείο</span><span lang="en">Lamia, Panteion, Marasleio Didaskaleio</span></span></span></li>
