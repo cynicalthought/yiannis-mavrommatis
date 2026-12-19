@@ -29,7 +29,7 @@
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth;scroll-padding-top:76px}
   body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:350;line-height:1.75;font-size:17px;-webkit-font-smoothing:antialiased}
-  img{max-width:100%;display:block}
+  img{max-width:100%;height:auto;display:block}
   a{color:var(--gold);text-underline-offset:3px}
   ::selection{background:var(--burgundy);color:#fff}
   :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -77,6 +77,7 @@
   .creds li{border-top:2px solid var(--brass);padding-top:10px;font-size:.86rem;line-height:1.5;color:var(--muted)}
   .creds b{display:block;font-weight:500;color:var(--text);font-size:.92rem}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2.4rem}
+  @media(max-width:560px){.cta .btn{flex:1 1 100%;justify-content:center}}
   .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-radius:1px;transition:background .2s,color .2s}
   .btn.solid{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
   .btn:hover{background:var(--gold2);border-color:var(--gold2);color:#fff}
@@ -99,7 +100,8 @@
   section.alt{background:var(--bg2)}
   .wrap{max-width:var(--max);margin:0 auto}
   .sec-head{display:grid;grid-template-columns:auto 1fr;gap:0 22px;align-items:baseline;margin-bottom:clamp(36px,5vw,60px)}
-  .num{font-family:var(--serif);font-size:1.05rem;color:var(--brass);letter-spacing:.08em;grid-row:span 2;padding-top:.2em}
+  .num{font-family:var(--serif);font-size:1.05rem;color:var(--brass);letter-spacing:.08em;padding-top:.2em}
+  .sec-head h2{grid-column:1/-1}
   .eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
   h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.4vw,3.3rem);line-height:1.08;margin-top:.25em}
   h3{font-family:var(--serif);font-weight:500;font-size:1.4rem;line-height:1.3}
@@ -133,6 +135,9 @@
 
   /* career */
   .career{list-style:none;margin-top:2.4em}
+  .career:first-child{margin-top:0}
+  .career:first-child li:first-child{border-top:0;padding-top:0}
+  .prose+blockquote{margin-top:2.6em;max-width:30em}
   .career li{display:grid;grid-template-columns:7.5em 1fr;gap:1.4em;padding:1em 0;border-top:1px solid var(--line)}
   .career .yr{font-family:var(--serif);color:var(--brass);font-size:1.1rem}
   .career b{font-weight:500;display:block}
@@ -142,8 +147,7 @@
   .book-grid{display:grid;grid-template-columns:.62fr 1.38fr;gap:clamp(32px,6vw,88px);align-items:start}
   @media(max-width:860px){.book-grid{grid-template-columns:1fr}}
   .book-grid>*,.two>*,.hero-in>*{min-width:0}
-  .two.book-meta{grid-template-columns:1fr 1fr;gap:40px}
-  @media(max-width:1040px){.two.book-meta{grid-template-columns:1fr}}
+  .book-meta .eyebrow{margin:2.2em 0 .4em}
   .subtitle{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.45;color:var(--muted);margin:-.2em 0 1.2em}
   .toc{columns:2;column-gap:2.4em;list-style:none;margin-top:1em}
   .toc li{break-inside:avoid}
@@ -297,7 +301,8 @@
       <h2><span lang="el">Από τις Πιτσινάδες στον κόσμο, και πίσω</span><span lang="en">From Pitsinades to the world, and back</span></h2>
     </div>
     <div class="two">
-      <div class="prose reveal">
+      <div class="reveal">
+      <div class="prose">
         <div lang="el">
           <p>Ο Γιάννης Μαυρομμάτης γεννήθηκε και μεγάλωσε στις Πιτσινάδες των Κυθήρων, στο γειτονικό χωριό του Προσκυνήματος του Αγίου Θεοδώρου. Τελείωσε το δημοτικό στα Αρονιάδικα και το γυμνάσιο στη Χώρα, και έφυγε από το νησί στα δεκαοχτώ του.</p>
           <p>Σπούδασε στην Παιδαγωγική Ακαδημία Λαμίας και στο Πάντειο Πανεπιστήμιο, ενώ δίδασκε σε σχολεία της Αττικής, και μετεκπαιδεύτηκε για δύο χρόνια στο Μαράσλειο Διδασκαλείο. Με υποτροφία του ΙΚΥ εκπόνησε διδακτορικό στην Εκπαίδευση στο Πανεπιστήμιο του Bristol, όπου δίδαξε επίσης για περίπου πέντε χρόνια στα ελληνικά σχολεία της πόλης.</p>
@@ -311,12 +316,13 @@
           <p>In retirement he has devoted himself to historical research. Since 2021 he has served on the board of the Kytherian Association of Athens.</p>
         </div>
       </div>
-      <div class="reveal">
         <blockquote>
           <span lang="el">«Αιτία εκπόνησης αυτής της εργασίας είναι ο σεβασμός και η αγάπη προς τον Άγιο που αναπτύχθηκαν μέσα μου για πολλά χρόνια μεγαλώνοντας δίπλα του.»</span>
           <span lang="en">“This work grew out of the respect and love for the Saint that developed in me over many years of growing up beside him.”</span>
           <cite><span lang="el">— Από τον Πρόλογο του συγγραφέα</span><span lang="en">— From the author's preface (translated)</span></cite>
         </blockquote>
+      </div>
+      <div class="reveal">
         <ol class="career">
           <li><span class="yr"><span lang="el">Κύθηρα</span><span lang="en">Kythera</span></span><span><b><span lang="el">Πιτσινάδες · Αρονιάδικα · Χώρα</span><span lang="en">Pitsinades · Aroniadika · Chora</span></b><span class="d"><span lang="el">Παιδικά και σχολικά χρόνια</span><span lang="en">Childhood and school years</span></span></span></li>
           <li><span class="yr"><span lang="el">Αθήνα</span><span lang="en">Athens</span></span><span><b><span lang="el">Δάσκαλος στην Αττική</span><span lang="en">Teacher in Attica</span></b><span class="d"><span lang="el">Λαμία, Πάντειο, Μαράσλειο Διδασκαλείο</span><span lang="en">Lamia, Panteion, Marasleio Didaskaleio</span></span></span></li>
@@ -373,7 +379,7 @@
           <a class="btn" href="https://exandas.com.gr/giannis-mavrommatis/" target="_blank" rel="noopener"><span lang="el">Αγορά · Εξάντας</span><span lang="en">Buy · Exandas</span></a>
         </div>
         <div class="rule"></div>
-        <div class="two book-meta">
+        <div class="book-meta">
           <ul class="facts">
             <li><span lang="el">Έκδοση</span><span lang="en">Published</span><span><span lang="el">Αθήνα, 2025 · 200 σελ.</span><span lang="en">Athens, 2025 · 200 pp.</span></span></li>
             <li><span lang="el">Επιμέλεια</span><span lang="en">Editor</span><span><span lang="el">Ρόζα Φατσέα</span><span lang="en">Roza Fatsea</span></span></li>
@@ -381,21 +387,14 @@
             <li><span lang="el">Αιγίδα</span><span lang="en">Auspices</span><span><span lang="el">Κυθηραϊκός Σύνδεσμος Αθηνών</span><span lang="en">Kytherian Association of Athens</span></span></li>
             <li><span>ISBN</span><span>979-618-00-5948-9</span></li>
           </ul>
-          <div>
-            <div class="eyebrow" style="margin-bottom:.4em"><span lang="el">Περιεχόμενα</span><span lang="en">Contents</span></div>
-            <ul class="toc" style="columns:1">
+            <div class="eyebrow"><span lang="el">Περιεχόμενα</span><span lang="en">Contents</span></div>
+            <ul class="toc">
               <li><a href="book/#p=7"><b lang="el" style="font-weight:300">Εισαγωγή</b><b lang="en" style="font-weight:300">Introduction</b><span>7</span></a></li>
               <li><a href="book/#p=11"><b lang="el" style="font-weight:300">Βίος του Οσίου Θεοδώρου</b><b lang="en" style="font-weight:300">Life of Saint Theodore</b><span>11</span></a></li>
               <li><a href="book/#p=24"><b lang="el" style="font-weight:300">Το Χρονικό του Χειλά</b><b lang="en" style="font-weight:300">The Chronicle of Cheilas</b><span>24</span></a></li>
               <li><a href="book/#p=33"><b lang="el" style="font-weight:300">Ο Ναός του Αγίου Θεοδώρου</b><b lang="en" style="font-weight:300">The Church of Saint Theodore</b><span>33</span></a></li>
               <li><a href="book/#p=55"><b lang="el" style="font-weight:300">Επισκοπή στον Άγιο Θεόδωρο</b><b lang="en" style="font-weight:300">The Bishopric</b><span>55</span></a></li>
               <li><a href="book/#p=70"><b lang="el" style="font-weight:300">Το Σχολείο</b><b lang="en" style="font-weight:300">The School</b><span>70</span></a></li>
-            </ul>
-          </div>
-        </div>
-        <details style="margin-top:1.4em">
-          <summary style="cursor:pointer;color:var(--gold);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase"><span lang="el">Όλα τα κεφάλαια</span><span lang="en">All chapters</span></summary>
-          <ul class="toc">
             <li><a href="book/#p=86"><b lang="el" style="font-weight:300">Εκκλησιαστικό Μουσείο</b><b lang="en" style="font-weight:300">Ecclesiastical Museum</b><span>86</span></a></li>
             <li><a href="book/#p=92"><b lang="el" style="font-weight:300">Μονή Οσίου Θεοδώρου</b><b lang="en" style="font-weight:300">Monastery of Saint Theodore</b><span>92</span></a></li>
             <li><a href="book/#p=102"><b lang="el" style="font-weight:300">Ακολουθίες και εκδόσεις</b><b lang="en" style="font-weight:300">Services and publications</b><span>102</span></a></li>
@@ -410,8 +409,8 @@
             <li><a href="book/#p=178"><b lang="el" style="font-weight:300">Βιβλιογραφία</b><b lang="en" style="font-weight:300">Bibliography</b><span>178</span></a></li>
             <li><a href="book/#p=188"><b style="font-weight:300">Abstract</b><span>188</span></a></li>
             <li><a href="book/#p=190"><b lang="el" style="font-weight:300">Ευρετήριο</b><b lang="en" style="font-weight:300">Index</b><span>190</span></a></li>
-          </ul>
-        </details>
+            </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -478,7 +477,7 @@
           </div>
         </article>
         <article class="video">
-          <button class="player" data-yt="4CgxCYVaA0k" style="background-image:url('img/yt-4CgxCYVaA0k.jpg')" aria-label="Play: Symposium Kytheraismos Australia, November 2022">
+          <button class="player" data-yt="4CgxCYVaA0k" style="background-image:url('img/yt-4CgxCYVaA0k.jpg?v=2')" aria-label="Play: Symposium Kytheraismos Australia, November 2022">
             <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
           </button>
           <div class="meta">
@@ -487,7 +486,7 @@
           </div>
         </article>
         <article class="video">
-          <button class="player" data-yt="lbtSe2nij5g" style="background-image:url('img/yt-lbtSe2nij5g.jpg')" aria-label="Play: Interview with Dr Yiannis Mavrommatis, 2001">
+          <button class="player" data-yt="lbtSe2nij5g" style="background-image:url('img/yt-lbtSe2nij5g.jpg?v=2')" aria-label="Play: Interview with Dr Yiannis Mavrommatis, 2001">
             <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
           </button>
           <div class="meta">
